@@ -185,12 +185,15 @@ function rangeLabel(item){
 /* ---------------- 시황 ---------------- */
 function quoteCard(q){
   const dir = q.direction || 'flat';
+  const sign = q.change > 0 ? '▲ ' : (q.change < 0 ? '▼ ' : '');
+  const change = q.change != null ? sign + fmt(Math.abs(q.change)) : '';
+  const asOf = timeLabel(q.as_of);
   const c = el('div','quote');
   c.innerHTML = `
     <div class="qname">${esc(q.name)}</div>
     <div class="qval ${dir}">${fmt(q.value)}</div>
-    <div class="qchg ${dir}">${q.change!=null?(q.change>0?'▲ ':q.change<0?'▼ ':'')+fmt(Math.abs(q.change))+' ':'':''}${pct(q.change_pct)}</div>
-    <div class="qas">${esc(q.market_status||'')} ${timeLabel(q.as_of)?'· '+timeLabel(q.as_of):''}</div>`;
+    <div class="qchg ${dir}">${change} ${pct(q.change_pct)}</div>
+    <div class="qas">${esc(q.market_status||'')}${asOf?' · '+asOf:''}</div>`;
   return c;
 }
 
@@ -262,9 +265,10 @@ const SRC_CLASS = {hackernews:'hn', producthunt:'ph', github:'gh', geeknews:'gn'
 function renderChips(){
   const box = $('#chips');
   box.innerHTML = '';
-  const counts = (DATA.trends && DATA.trends.items || []).reduce((a,it)=>{a[it.category]=(a[it.category]||0)+1;return a;},{});
+  const items = (DATA.trends && DATA.trends.items) || [];
+  const counts = items.reduce((a,it)=>{a[it.category]=(a[it.category]||0)+1;return a;},{});
   CAT_ORDER.filter(c=>c==='전체'||counts[c]).forEach(c=>{
-    const b = el('div', 'chip'+(c===activeCat?' active':''), `${esc(c)}${c==='전체'?` ${DATA.trends.items.length}`:(counts[c]?` ${counts[c]}`:'')}`);
+    const b = el('div', 'chip'+(c===activeCat?' active':''), `${esc(c)}${c==='전체'?` ${items.length}`:(counts[c]?` ${counts[c]}`:'')}`);
     b.onclick = ()=>{ activeCat=c; renderChips(); renderTrends(); };
     box.appendChild(b);
   });
