@@ -208,7 +208,7 @@ function ipoRow(item, kind){
     <div class="body">
       <div class="nm">${esc(item.name)}</div>
       <div class="meta">
-        <span><b>${kind==='list'?'상장':'청약'}</b> ${esc(rangeLabel(item))}</span>
+        <span><b>${kind==='list'?'상장':'청약'}</b> ${esc(kind==='list' && item.listing_date ? mdLabel(item.listing_date) : rangeLabel(item))}</span>
         ${price?`<span>${priceLabel} <b>${esc(price)}</b></span>`:''}
         ${item.broker?`<span>${esc(item.broker)}</span>`:''}
         ${item.competition?`<span>경쟁률 <b>${esc(item.competition)}</b></span>`:''}
