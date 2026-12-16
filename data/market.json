@@ -1,0 +1,347 @@
+{
+  "generated_at": "2026-12-17T07:03:44+09:00",
+  "date_kst": "2026-12-17",
+  "indices_us": [
+    {
+      "name": "S&P 500",
+      "short": "S&P500",
+      "symbol": "^GSPC",
+      "value": 6974.08,
+      "change": 80.62,
+      "change_pct": 1.17,
+      "direction": "up",
+      "as_of": "2026-12-16T16:36:38-05:00",
+      "market_status": "CLOSE",
+      "source": "네이버 금융 (미국지수)"
+    },
+    {
+      "name": "나스닥",
+      "short": "NASDAQ",
+      "symbol": "^IXIC",
+      "value": 23448.5,
+      "change": 342.07,
+      "change_pct": 1.48,
+      "direction": "up",
+      "as_of": "2026-12-16T17:03:39-05:00",
+      "market_status": "CLOSE",
+      "source": "네이버 금융 (미국지수)"
+    },
+    {
+      "name": "다우",
+      "short": "DOW",
+      "symbol": "^DJI",
+      "value": 47916.42,
+      "change": 202.91,
+      "change_pct": 0.43,
+      "direction": "up",
+      "as_of": "2026-12-16T16:36:46-05:00",
+      "market_status": "CLOSE",
+      "source": "네이버 금융 (미국지수)"
+    }
+  ],
+  "kospi": {
+    "name": "코스피",
+    "short": "KOSPI",
+    "symbol": "^KS11",
+    "value": 5039.69,
+    "change": 29.65,
+    "change_pct": 0.59,
+    "direction": "up",
+    "as_of": "2026-12-16T20:15:00+09:00",
+    "market_status": "CLOSE",
+    "source": "네이버 금융 (국내지수)"
+  },
+  "fx": {
+    "name": "원/달러",
+    "short": "USD/KRW",
+    "symbol": "USDKRW",
+    "value": 1356.5,
+    "change": 15.5,
+    "change_pct": 1.16,
+    "direction": "up",
+    "as_of": "2026-12-17T06:01:38+09:00",
+    "market_status": "OPEN",
+    "source": "네이버 금융 (하나은행 고시)"
+  },
+  "headline": [
+    "뉴욕 3대 지수 모두 상승 마감",
+    "S&P 500 6,974.08 (+1.17%)",
+    "나스닥 23,448.50 (+1.48%)",
+    "다우 47,916.42 (+0.43%)",
+    "원/달러 1,356.50원 (+1.16%)",
+    "코스피 5,039.69 (+0.59%)"
+  ],
+  "ipo": {
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "today_subs": [],
+    "week_subs": [
+      {
+        "name": "데스틴파워",
+        "range_text": "2026.12.11~12.14",
+        "start": "2026-12-11",
+        "end": "2026-12-14",
+        "price_fixed": "6,000",
+        "price_hope": "8,000~11,000",
+        "competition": "41.38:1",
+        "broker": "한국투자증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2356&l=",
+        "status": "청약 마감",
+        "d_day": -6,
+        "progress_day": null
+      },
+      {
+        "name": "엠디에스코리아",
+        "range_text": "2026.12.14~12.15",
+        "start": "2026-12-14",
+        "end": "2026-12-15",
+        "price_fixed": "11,500",
+        "price_hope": "9,500~11,500",
+        "competition": "1795.57:1",
+        "broker": "미래에셋증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2362&l=",
+        "status": "청약 마감",
+        "d_day": -3,
+        "progress_day": null
+      },
+      {
+        "name": "제논",
+        "range_text": "2026.12.14~12.15",
+        "start": "2026-12-14",
+        "end": "2026-12-15",
+        "price_fixed": "8,000",
+        "price_hope": "9,700~12,200",
+        "competition": "123.88:1",
+        "broker": "삼성증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2341&l=",
+        "status": "청약 마감",
+        "d_day": -3,
+        "progress_day": null
+      }
+    ],
+    "upcoming_subs": [
+      {
+        "name": "BNK스팩4호",
+        "range_text": "2027.01.11~01.12",
+        "start": "2027-01-11",
+        "end": "2027-01-12",
+        "price_fixed": null,
+        "price_hope": "2,000~2,000",
+        "competition": null,
+        "broker": "BNK투자증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2365&l=",
+        "status": "청약 예정",
+        "d_day": 25,
+        "progress_day": null
+      },
+      {
+        "name": "제이앤티지",
+        "range_text": "2027.01.13~01.14",
+        "start": "2027-01-13",
+        "end": "2027-01-14",
+        "price_fixed": null,
+        "price_hope": "21,000~26,000",
+        "competition": null,
+        "broker": "대신증권,NH투자증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2366&l=",
+        "status": "청약 예정",
+        "d_day": 27,
+        "progress_day": null
+      },
+      {
+        "name": "태석광학",
+        "range_text": "2027.01.18~01.19",
+        "start": "2027-01-18",
+        "end": "2027-01-19",
+        "price_fixed": null,
+        "price_hope": "17,500~20,200",
+        "competition": null,
+        "broker": "신한투자증권,대신증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2360&l=",
+        "status": "청약 예정",
+        "d_day": 32,
+        "progress_day": null
+      },
+      {
+        "name": "이나인페이",
+        "range_text": "2027.01.19~01.20",
+        "start": "2027-01-19",
+        "end": "2027-01-20",
+        "price_fixed": null,
+        "price_hope": "7,500~10,500",
+        "competition": null,
+        "broker": "한국투자증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2361&l=",
+        "status": "청약 예정",
+        "d_day": 33,
+        "progress_day": null
+      },
+      {
+        "name": "씨아이에스케미칼",
+        "range_text": "2027.01.21~01.22",
+        "start": "2027-01-21",
+        "end": "2027-01-22",
+        "price_fixed": null,
+        "price_hope": "5,000~6,000",
+        "competition": null,
+        "broker": "KB증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2348&l=",
+        "status": "청약 예정",
+        "d_day": 35,
+        "progress_day": null
+      },
+      {
+        "name": "범한메카텍(구.두산메카텍)",
+        "range_text": "2027.01.25~01.26",
+        "start": "2027-01-25",
+        "end": "2027-01-26",
+        "price_fixed": null,
+        "price_hope": "22,800~28,000",
+        "competition": null,
+        "broker": "NH투자증권,유진투자증권,BNK투자증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2364&l=",
+        "status": "청약 예정",
+        "d_day": 39,
+        "progress_day": null
+      },
+      {
+        "name": "피지티",
+        "range_text": "2027.01.26~01.27",
+        "start": "2027-01-26",
+        "end": "2027-01-27",
+        "price_fixed": null,
+        "price_hope": "15,000~18,000",
+        "competition": null,
+        "broker": "한국투자증권,유안타증권",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2363&l=",
+        "status": "청약 예정",
+        "d_day": 40,
+        "progress_day": null
+      }
+    ],
+    "week_listings": [
+      {
+        "name": "우리투자스팩1호",
+        "listing_date": "2026-12-14",
+        "listing_text": "2026/12/14",
+        "price": "1,857",
+        "change_pct": "-0.05%",
+        "ipo_price": "2,000",
+        "vs_ipo": "-7.15%",
+        "status": "상장",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2354&l="
+      },
+      {
+        "name": "다비오",
+        "listing_date": "2026-12-18",
+        "listing_text": "2026/12/18",
+        "price": null,
+        "change_pct": null,
+        "ipo_price": "10,000",
+        "vs_ipo": null,
+        "status": "상장 예정",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2358&l="
+      }
+    ],
+    "upcoming_listings": [
+      {
+        "name": "다비오",
+        "listing_date": "2026-12-18",
+        "listing_text": "2026/12/18",
+        "price": null,
+        "change_pct": null,
+        "ipo_price": "10,000",
+        "vs_ipo": null,
+        "status": "상장 예정",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2358&l="
+      },
+      {
+        "name": "인터엑스",
+        "listing_date": "2026-12-21",
+        "listing_text": "2026/12/21",
+        "price": null,
+        "change_pct": null,
+        "ipo_price": "8,000",
+        "vs_ipo": null,
+        "status": "상장 예정",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2353&l="
+      },
+      {
+        "name": "데스틴파워",
+        "listing_date": "2026-12-22",
+        "listing_text": "2026/12/22",
+        "price": null,
+        "change_pct": null,
+        "ipo_price": "6,000",
+        "vs_ipo": null,
+        "status": "상장 예정",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2356&l="
+      },
+      {
+        "name": "엠디에스코리아",
+        "listing_date": "2026-12-23",
+        "listing_text": "2026/12/23",
+        "price": null,
+        "change_pct": null,
+        "ipo_price": "11,500",
+        "vs_ipo": null,
+        "status": "상장 예정",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2362&l="
+      },
+      {
+        "name": "제논",
+        "listing_date": "2026-12-24",
+        "listing_text": "2026/12/24",
+        "price": null,
+        "change_pct": null,
+        "ipo_price": "8,000",
+        "vs_ipo": null,
+        "status": "상장 예정",
+        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2341&l="
+      }
+    ],
+    "counts": {
+      "subs_parsed": 30,
+      "listings_parsed": 20,
+      "today_subs": 0,
+      "week_subs": 3,
+      "week_listings": 2
+    }
+  },
+  "sources": [
+    {
+      "name": "네이버 금융 미국지수",
+      "url": "https://m.stock.naver.com/worldstock/index/.INX",
+      "status": "ok",
+      "detail": "3개 지수 수집"
+    },
+    {
+      "name": "네이버 금융 국내지수",
+      "url": "https://m.stock.naver.com/domestic/index/KOSPI",
+      "status": "ok",
+      "detail": "코스피"
+    },
+    {
+      "name": "네이버 금융 환율(하나은행 고시)",
+      "url": "https://m.stock.naver.com/marketindex/exchange/FX_USDKRW",
+      "status": "ok",
+      "detail": "원/달러"
+    },
+    {
+      "name": "38커뮤니케이션 공모주 청약일정",
+      "url": "http://www.38.co.kr/html/fund/index.htm?o=k",
+      "status": "ok",
+      "detail": "30건 파싱"
+    },
+    {
+      "name": "38커뮤니케이션 신규상장",
+      "url": "http://www.38.co.kr/html/fund/index.htm?o=nw",
+      "status": "ok",
+      "detail": "20건 파싱"
+    }
+  ],
+  "stats": {
+    "errors": [],
+    "requests": 7
+  }
+}
