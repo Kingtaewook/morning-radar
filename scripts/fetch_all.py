@@ -529,13 +529,13 @@ def build_ipo() -> tuple[dict, list[dict]]:
 
     week_subs = [x for x in subs_sorted if date.fromisoformat(x["start"]) <= week_end and date.fromisoformat(x["end"]) >= week_start]
     today_subs = [x for x in subs_sorted if x["status"] == "청약 진행중"]
-    upcoming_subs = [x for x in subs_sorted if date.fromisoformat(x["start"]) > today][:10]
+    upcoming_subs = [x for x in subs_sorted if date.fromisoformat(x["start"]) > week_end][:10]
 
     week_listings = [
         x for x in listings_sorted if week_start <= date.fromisoformat(x["listing_date"]) <= week_end
     ]
     upcoming_listings = [
-        x for x in listings_sorted if date.fromisoformat(x["listing_date"]) >= today
+        x for x in listings_sorted if date.fromisoformat(x["listing_date"]) > week_end
     ][:10]
 
     ipo = {
@@ -909,7 +909,7 @@ def fetch_showhn(limit: int = 4) -> list[dict]:
         items.append(
             make_item(
                 "showhn", "Show HN", hit["title"],
-                hit.get("story_text") or "",
+                "",
                 link, hit.get("created_at"),
                 {"points": hit.get("points") or 0, "comments": hit.get("num_comments"),
                  "discussion": f"https://news.ycombinator.com/item?id={hit.get('objectID')}"},
