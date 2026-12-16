@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:03:44+09:00",
+  "generated_at": "2026-12-17T07:10:52+09:00",
   "date_kst": "2026-12-17",
   "indices_us": [
     {
@@ -22,7 +22,7 @@
       "change": 342.07,
       "change_pct": 1.48,
       "direction": "up",
-      "as_of": "2026-12-16T17:03:39-05:00",
+      "as_of": "2026-12-16T17:10:51-05:00",
       "market_status": "CLOSE",
       "source": "네이버 금융 (미국지수)"
     },
@@ -244,17 +244,6 @@
       }
     ],
     "upcoming_listings": [
-      {
-        "name": "다비오",
-        "listing_date": "2026-12-18",
-        "listing_text": "2026/12/18",
-        "price": null,
-        "change_pct": null,
-        "ipo_price": "10,000",
-        "vs_ipo": null,
-        "status": "상장 예정",
-        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2358&l="
-      },
       {
         "name": "인터엑스",
         "listing_date": "2026-12-21",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:03:51+09:00",
+  "generated_at": "2026-12-17T07:10:57+09:00",
   "date_kst": "2026-12-17",
   "items": [
     {
@@ -42,13 +42,13 @@
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "Kea by Heard Labs",
-      "title_ko": "Kea by Heard Labs",
-      "summary_ko": "일을 처리하는 AI 팀원",
-      "summary_original": "Your AI teammate who gets stuff done",
-      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
-      "published": "2026-12-14T22:21:12-08:00",
+      "category": "개발도구",
+      "title": "SciSpace API",
+      "title_ko": "SciSpace API",
+      "summary_ko": "한 번의 API 호출로 앱에서 전체 연구 에이전트를 실행하세요.",
+      "summary_original": "Run a full research agent in your app with one API call",
+      "url": "https://www.producthunt.com/products/typeset",
+      "published": "2026-12-11T03:44:56-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -69,11 +69,11 @@
       "published": "2026-12-17",
       "metric": {
         "points": 621,
-        "stars": 10002,
+        "stars": 10010,
         "language": "JavaScript"
       },
       "heat": 95,
-      "metric_label": "오늘 +621★ · 누적 10,002★ · JavaScript",
+      "metric_label": "오늘 +621★ · 누적 10,010★ · JavaScript",
       "rank": 4
     },
     {
@@ -124,24 +124,24 @@
       "url": "https://github.com/lostfnm/hotd0g",
       "published": "2026-12-15T16:03:32Z",
       "metric": {
-        "points": 2472,
-        "comments": 1242,
+        "points": 2473,
+        "comments": 1243,
         "discussion": "https://news.ycombinator.com/item?id=50906571"
       },
       "heat": 85.0,
-      "metric_label": "HN 2472점 · 댓글 1242",
+      "metric_label": "HN 2473점 · 댓글 1243",
       "rank": 7
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "수익화·SaaS",
-      "title": "G-MOS",
-      "title_ko": "G-MOS",
-      "summary_ko": "제품 피드에서 자동 업데이트되는 광고 크리에이티브를 생성하세요.",
-      "summary_original": "Create self-updating ad creatives from your product feed",
-      "url": "https://www.producthunt.com/products/g-mos",
-      "published": "2026-11-19T03:58:50-08:00",
+      "category": "생산성",
+      "title": "Willow Notetaker",
+      "title_ko": "Willow Notetaker",
+      "summary_ko": "봇을 초대하지 않고 회의록 작성",
+      "summary_original": "Take meeting notes without inviting a bot",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "published": "2026-12-15T19:12:05-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -162,21 +162,21 @@
       "published": "2026-12-17",
       "metric": {
         "points": 830,
-        "stars": 2549,
+        "stars": 2553,
         "language": "Rust"
       },
       "heat": 92,
-      "metric_label": "오늘 +830★ · 누적 2,549★ · Rust",
+      "metric_label": "오늘 +830★ · 누적 2,553★ · Rust",
       "rank": 9
     },
     {
       "source": "showhn",
       "source_label": "Show HN",
-      "category": "개발도구",
+      "category": "트렌드",
       "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
       "title_ko": "[Show HN] Dedalus Machines - E를 EC2에 다시 넣기",
-      "summary_ko": "저는 어리고 순진했을 때 AWS Lambda를 사랑했습니다. 사용한 경우에만 요금이 청구됩니다. 청구되면 매우 저렴합니다. 그러다가 나이가 들어서 장밋빛 안경을 잃어버리고 이것저것 물어보기 시작했어요. 루트 액세스가 없습니까? 알았어, 난 살 거야 도커가 없나요? 정말?? 15분 이상…",
-      "summary_original": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live.…",
+      "summary_ko": "",
+      "summary_original": "",
       "url": "https://news.ycombinator.com/item?id=50905886",
       "published": "2026-12-15T15:10:39Z",
       "metric": {
@@ -211,30 +211,30 @@
       "source_label": "Hacker News",
       "category": "개발도구",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "title_ko": "우리는 의회에 오픈 소스와 오픈 웨이트 AI를 보호할 것을 요청합니다.",
+      "title_ko": "우리는 의회에 오픈 소스와 오픈 웨이트 A.I를 보호할 것을 요청합니다.",
       "summary_ko": "",
       "summary_original": "",
       "url": "https://openintelligence.foundation/protect-open-models/",
       "published": "2026-12-16T00:36:57Z",
       "metric": {
         "points": 1148,
-        "comments": 389,
+        "comments": 390,
         "discussion": "https://news.ycombinator.com/item?id=50913048"
       },
       "heat": 77.4,
-      "metric_label": "HN 1148점 · 댓글 389",
+      "metric_label": "HN 1148점 · 댓글 390",
       "rank": 12
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "앱·디자인",
-      "title": "Tempo",
-      "title_ko": "Tempo",
-      "summary_ko": "프로덕션 코드와 함께 작동하는 디자인 캔버스",
-      "summary_original": "A design canvas that works with production code",
-      "url": "https://www.producthunt.com/products/tempo-labs",
-      "published": "2026-12-14T09:48:12-08:00",
+      "category": "AI",
+      "title": "Kea by Heard Labs",
+      "title_ko": "Kea by Heard Labs",
+      "summary_ko": "일을 처리하는 AI 팀원",
+      "summary_original": "Your AI teammate who gets stuff done",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "published": "2026-12-14T22:21:12-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -255,21 +255,21 @@
       "published": "2026-12-17",
       "metric": {
         "points": 2126,
-        "stars": 108444,
+        "stars": 108450,
         "language": "TypeScript"
       },
       "heat": 89,
-      "metric_label": "오늘 +2,126★ · 누적 108,444★ · TypeScript",
+      "metric_label": "오늘 +2,126★ · 누적 108,450★ · TypeScript",
       "rank": 14
     },
     {
       "source": "showhn",
       "source_label": "Show HN",
-      "category": "개발도구",
+      "category": "트렌드",
       "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
       "title_ko": "[Show HN] Undertone – 초음파에 가까운 소리를 사용하는 오프라인 암호화 메시징",
-      "summary_ko": "안녕하세요 여러분, 저는 장치가 서로 통신하는 다양한 방법을 탐구하기 위해 이것을 만들었습니다. webapp은 장치 간에 정보를 전달하기 위해 거의 초음파를 사용하며, 추가 하드웨어나 설치 없이 브라우저에서 완전히 실행됩니다. 일단 로드되면 블, Wi-Fi, 데이터 등을 꺼서 노트북과…",
-      "summary_original": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no e…",
+      "summary_ko": "",
+      "summary_original": "",
       "url": "https://sparkyniner.github.io/undertone/",
       "published": "2026-12-16T04:43:43Z",
       "metric": {
@@ -321,13 +321,13 @@
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "트렌드",
-      "title": "Clypy Teams",
-      "title_ko": "Clypy Teams",
-      "summary_ko": "모든 기기에서 전체 팀이 사용할 수 있는 저장 답변",
-      "summary_original": "Saved replies for your whole team, on every device",
-      "url": "https://www.producthunt.com/products/clypy",
-      "published": "2026-12-15T22:20:19-08:00",
+      "category": "개발도구",
+      "title": "Anime.js Editor",
+      "title_ko": "Anime.js Editor",
+      "summary_ko": "웹용 애니메이션 편집기",
+      "summary_original": "Animation editor for the web",
+      "url": "https://www.producthunt.com/products/anime-js-editor",
+      "published": "2026-12-09T04:49:22-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -348,11 +348,11 @@
       "published": "2026-12-17",
       "metric": {
         "points": 899,
-        "stars": 71190,
+        "stars": 71196,
         "language": "HTML"
       },
       "heat": 86,
-      "metric_label": "오늘 +899★ · 누적 71,190★ · HTML",
+      "metric_label": "오늘 +899★ · 누적 71,196★ · HTML",
       "rank": 19
     },
     {
@@ -361,8 +361,8 @@
       "category": "생산성",
       "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
       "title_ko": "[Show HN] 이메일 뒤에 있는 사람을 알아내는 Gmail 확장 프로그램을 만들었습니다.",
-      "summary_ko": "저는 보안 엔지니어이고 진정한 이메일 OSINT 도구인 MailAccess(github.com/KatrielMoses/MailAccess)를 구축했습니다. 이는 동일한 조회를 제공하지만 브라우저 내에 바로 통합됩니다. 당신이 해야 할 일은 이메일을 열고 \"찾기\"를 클릭하는 것뿐입니다.…",
-      "summary_original": "Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and…",
+      "summary_ko": "",
+      "summary_original": "",
       "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
       "published": "2026-12-16T13:10:15Z",
       "metric": {
@@ -404,23 +404,23 @@
       "published": "2026-12-14T19:02:44Z",
       "metric": {
         "points": 1688,
-        "comments": 1475,
+        "comments": 1476,
         "discussion": "https://news.ycombinator.com/item?id=50895017"
       },
       "heat": 75.0,
-      "metric_label": "HN 1688점 · 댓글 1475",
+      "metric_label": "HN 1688점 · 댓글 1476",
       "rank": 22
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "Final Call",
-      "title_ko": "Final Call",
-      "summary_ko": "Mac용 전체 화면 회의 알람 및 노치 텔레프롬프터",
-      "summary_original": "Fullscreen meeting alarm and notch teleprompter for Mac",
-      "url": "https://www.producthunt.com/products/final-call",
-      "published": "2026-11-21T10:17:34-08:00",
+      "category": "앱·디자인",
+      "title": "Tempo",
+      "title_ko": "Tempo",
+      "summary_ko": "프로덕션 코드와 함께 작동하는 디자인 캔버스",
+      "summary_original": "A design canvas that works with production code",
+      "url": "https://www.producthunt.com/products/tempo-labs",
+      "published": "2026-12-14T09:48:12-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -441,11 +441,11 @@
       "published": "2026-12-17",
       "metric": {
         "points": 1313,
-        "stars": 349498,
+        "stars": 349506,
         "language": "Shell"
       },
       "heat": 83,
-      "metric_label": "오늘 +1,313★ · 누적 349,498★ · Shell",
+      "metric_label": "오늘 +1,313★ · 누적 349,506★ · Shell",
       "rank": 24
     },
     {
@@ -477,24 +477,24 @@
       "url": "https://annas-archive.gl/",
       "published": "2026-12-16T18:58:40Z",
       "metric": {
-        "points": 1500,
-        "comments": 340,
+        "points": 1556,
+        "comments": 351,
         "discussion": "https://news.ycombinator.com/item?id=50924202"
       },
       "heat": 75.0,
-      "metric_label": "HN 1500점 · 댓글 340",
+      "metric_label": "HN 1556점 · 댓글 351",
       "rank": 26
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "생산성",
-      "title": "Willow Notetaker",
-      "title_ko": "Willow Notetaker",
-      "summary_ko": "봇을 초대하지 않고 회의록 작성",
-      "summary_original": "Take meeting notes without inviting a bot",
-      "url": "https://www.producthunt.com/products/willow-voice",
-      "published": "2026-12-15T19:12:05-08:00",
+      "category": "AI",
+      "title": "SparrowCRM",
+      "title_ko": "SparrowCRM",
+      "summary_ko": "고객을 조사하고, 접근하고, 유지하기 위한 통합 컨텍스트 AI CRM",
+      "summary_original": "Unified context AI CRM to research, reach & retain customers",
+      "url": "https://www.producthunt.com/products/sparrowcrm",
+      "published": "2026-12-04T05:04:37-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -515,11 +515,11 @@
       "published": "2026-12-17",
       "metric": {
         "points": 2615,
-        "stars": 17779,
+        "stars": 17790,
         "language": "Python"
       },
       "heat": 80,
-      "metric_label": "오늘 +2,615★ · 누적 17,779★ · Python",
+      "metric_label": "오늘 +2,615★ · 누적 17,790★ · Python",
       "rank": 28
     },
     {
@@ -543,13 +543,13 @@
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "SparrowCRM",
-      "title_ko": "SparrowCRM",
-      "summary_ko": "고객을 조사하고, 접근하고, 유지하기 위한 통합 컨텍스트 AI CRM",
-      "summary_original": "Unified context AI CRM to research, reach & retain customers",
-      "url": "https://www.producthunt.com/products/sparrowcrm",
-      "published": "2026-12-04T05:04:37-08:00",
+      "category": "트렌드",
+      "title": "Insta360 Toast",
+      "title_ko": "Insta360 Toast",
+      "summary_ko": "어디서나 업데이트할 수 있는 작은 컬러 E 잉크 사진 프레임",
+      "summary_original": "A tiny color E Ink photo frame you can update from anywhere",
+      "url": "https://www.producthunt.com/products/insta-360",
+      "published": "2026-12-15T21:07:47-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -570,11 +570,11 @@
       "published": "2026-12-17",
       "metric": {
         "points": 521,
-        "stars": 1856,
+        "stars": 1857,
         "language": "C#"
       },
       "heat": 77,
-      "metric_label": "오늘 +521★ · 누적 1,856★ · C#",
+      "metric_label": "오늘 +521★ · 누적 1,857★ · C#",
       "rank": 31
     },
     {
@@ -598,13 +598,13 @@
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "Gleap 2",
-      "title_ko": "Gleap 2",
-      "summary_ko": "사용자 지원 티켓을 병합 코드로 바꾸는 AI 에이전트",
-      "summary_original": "AI agents that turn user support tickets into merged code",
-      "url": "https://www.producthunt.com/products/gleap",
-      "published": "2026-12-09T01:57:00-08:00",
+      "category": "수익화·SaaS",
+      "title": "G-MOS",
+      "title_ko": "G-MOS",
+      "summary_ko": "제품 피드에서 자동 업데이트되는 광고 크리에이티브를 생성하세요.",
+      "summary_original": "Create self-updating ad creatives from your product feed",
+      "url": "https://www.producthunt.com/products/g-mos",
+      "published": "2026-11-19T03:58:50-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -619,27 +619,27 @@
       "category": "개발도구",
       "title": "horizon-rust/horizon",
       "title_ko": "horizon-rust/horizon",
-      "summary_ko": "Rust로 다시 작성된 Minecraft 26.3.",
+      "summary_ko": "Rust로 재작성된 Minecraft 26.3.",
       "summary_original": "Minecraft 26.3 rewritten in Rust.",
       "url": "https://github.com/horizon-rust/horizon",
       "published": "2026-12-17",
       "metric": {
         "points": 1040,
-        "stars": 14770,
+        "stars": 14771,
         "language": "Rust"
       },
       "heat": 74,
-      "metric_label": "오늘 +1,040★ · 누적 14,770★ · Rust",
+      "metric_label": "오늘 +1,040★ · 누적 14,771★ · Rust",
       "rank": 34
     }
   ],
   "categories": {
-    "트렌드": 8,
+    "트렌드": 10,
     "개발도구": 7,
-    "AI": 14,
+    "AI": 12,
     "앱·디자인": 2,
-    "수익화·SaaS": 1,
-    "생산성": 2
+    "생산성": 2,
+    "수익화·SaaS": 1
   },
   "sources": [
     {
@@ -674,13 +674,13 @@
     }
   ],
   "translation": {
-    "google": 26,
-    "mymemory": 1,
+    "google": 24,
+    "mymemory": 0,
     "skipped_ko": 0,
     "failed": 0
   },
   "stats": {
     "errors": [],
-    "requests": 40
+    "requests": 36
   }
 }
