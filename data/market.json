@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:10:52+09:00",
+  "generated_at": "2026-12-17T11:45:17+09:00",
   "date_kst": "2026-12-17",
   "indices_us": [
     {
@@ -22,7 +22,7 @@
       "change": 342.07,
       "change_pct": 1.48,
       "direction": "up",
-      "as_of": "2026-12-16T17:10:51-05:00",
+      "as_of": "2026-12-16T17:15:59-05:00",
       "market_status": "CLOSE",
       "source": "네이버 금융 (미국지수)"
     },
@@ -43,23 +43,23 @@
     "name": "코스피",
     "short": "KOSPI",
     "symbol": "^KS11",
-    "value": 5039.69,
-    "change": 29.65,
-    "change_pct": 0.59,
+    "value": 5147.92,
+    "change": 108.23,
+    "change_pct": 2.15,
     "direction": "up",
-    "as_of": "2026-12-16T20:15:00+09:00",
-    "market_status": "CLOSE",
+    "as_of": "2026-12-17T11:45:19+09:00",
+    "market_status": "OPEN",
     "source": "네이버 금융 (국내지수)"
   },
   "fx": {
     "name": "원/달러",
     "short": "USD/KRW",
     "symbol": "USDKRW",
-    "value": 1356.5,
-    "change": 15.5,
-    "change_pct": 1.16,
-    "direction": "up",
-    "as_of": "2026-12-17T06:01:38+09:00",
+    "value": 1347.8,
+    "change": -8.7,
+    "change_pct": -0.64,
+    "direction": "down",
+    "as_of": "2026-12-17T11:42:23+09:00",
     "market_status": "OPEN",
     "source": "네이버 금융 (하나은행 고시)"
   },
@@ -68,8 +68,8 @@
     "S&P 500 6,974.08 (+1.17%)",
     "나스닥 23,448.50 (+1.48%)",
     "다우 47,916.42 (+0.43%)",
-    "원/달러 1,356.50원 (+1.16%)",
-    "코스피 5,039.69 (+0.59%)"
+    "원/달러 1,347.80원 (-0.64%)",
+    "코스피 5,147.92 (+2.15%)"
   ],
   "ipo": {
     "week_start": "2026-12-14",

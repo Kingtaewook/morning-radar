@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T07:10:57+09:00",
+  "generated_at": "2026-12-17T11:45:34+09:00",
   "date_kst": "2026-12-17",
   "items": [
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "트렌드",
-      "title": "절대반지 - 형식 검증을 마친 TLS 구현이 자유 소프트웨어에 던지는 딜레마",
-      "title_ko": "절대반지 - 형식 검증을 마친 TLS 구현이 자유 소프트웨어에 던지는 딜레마",
-      "summary_ko": "정확성을 형식적으로 증명한 TLS 구현을 쓰고 싶지만, 사실상 극소수만 다시 빌드할 수 있다는 점에서 자유 소프트웨어의 앞날이 걱정됨",
-      "summary_original": "정확성을 형식적으로 증명한 TLS 구현을 쓰고 싶지만, 사실상 극소수만 다시 빌드할 수 있다는 점에서 자유 소프트웨어의 앞날이 걱정됨",
-      "url": "https://news.hada.io/topic?id=39138",
-      "published": "2026-12-17T06:02:19+09:00",
+      "title": "Show GN: ArachneControl –로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP에이전트)",
+      "title_ko": "Show GN: ArachneControl –로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP에이전트)",
+      "summary_ko": "로그인 벽 : 내 세션(쿠키) 그대로 접근합니다.",
+      "summary_original": "로그인 벽 : 내 세션(쿠키) 그대로 접근합니다.",
+      "url": "https://news.hada.io/topic?id=39152",
+      "published": "2026-12-17T10:06:14+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -32,23 +32,23 @@
       "published": "2026-12-14T11:52:31Z",
       "metric": {
         "points": 1775,
-        "comments": 280,
+        "comments": 281,
         "discussion": "https://news.ycombinator.com/item?id=50888574"
       },
       "heat": 110.0,
-      "metric_label": "HN 1775점 · 댓글 280",
+      "metric_label": "HN 1775점 · 댓글 281",
       "rank": 2
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "개발도구",
-      "title": "SciSpace API",
-      "title_ko": "SciSpace API",
-      "summary_ko": "한 번의 API 호출로 앱에서 전체 연구 에이전트를 실행하세요.",
-      "summary_original": "Run a full research agent in your app with one API call",
-      "url": "https://www.producthunt.com/products/typeset",
-      "published": "2026-12-11T03:44:56-08:00",
+      "category": "AI",
+      "title": "SparrowCRM",
+      "title_ko": "SparrowCRM",
+      "summary_ko": "고객을 조사하고, 접근하고, 유지하기 위한 통합 컨텍스트 AI CRM",
+      "summary_original": "Unified context AI CRM to research, reach & retain customers",
+      "url": "https://www.producthunt.com/products/sparrowcrm",
+      "published": "2026-12-04T05:04:37-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -68,12 +68,12 @@
       "url": "https://github.com/openai/plugins",
       "published": "2026-12-17",
       "metric": {
-        "points": 621,
-        "stars": 10010,
+        "points": 620,
+        "stars": 10212,
         "language": "JavaScript"
       },
       "heat": 95,
-      "metric_label": "오늘 +621★ · 누적 10,010★ · JavaScript",
+      "metric_label": "오늘 +620★ · 누적 10,212★ · JavaScript",
       "rank": 4
     },
     {
@@ -87,24 +87,24 @@
       "url": "https://github.com/cleett/amda",
       "published": "2026-12-15T15:21:50Z",
       "metric": {
-        "points": 192,
+        "points": 197,
         "comments": 59,
         "discussion": "https://news.ycombinator.com/item?id=50906026"
       },
       "heat": 85,
-      "metric_label": "Show HN · 192점 · 댓글 59",
+      "metric_label": "Show HN · 197점 · 댓글 59",
       "rank": 5
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "AI",
-      "title": "이 가중치는 나를 설레게 하지 않는다 - 가중치를 지워 LLM 미세 조정하기",
-      "title_ko": "이 가중치는 나를 설레게 하지 않는다 - 가중치를 지워 LLM 미세 조정하기",
-      "summary_ko": "삭제 튜닝 (Deletion Tuning)은 LLM의 게이트 가중치 일부를 0으로 만드는 것만으로 모델의 동작을 미세 조정하는 기법임",
-      "summary_original": "삭제 튜닝 (Deletion Tuning)은 LLM의 게이트 가중치 일부를 0으로 만드는 것만으로 모델의 동작을 미세 조정하는 기법임",
-      "url": "https://news.hada.io/topic?id=39137",
-      "published": "2026-12-17T05:54:03+09:00",
+      "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+      "title_ko": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+      "summary_ko": "고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE)의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함",
+      "summary_original": "고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE)의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함",
+      "url": "https://news.hada.io/topic?id=39150",
+      "published": "2026-12-17T10:00:03+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -124,24 +124,24 @@
       "url": "https://github.com/lostfnm/hotd0g",
       "published": "2026-12-15T16:03:32Z",
       "metric": {
-        "points": 2473,
-        "comments": 1243,
+        "points": 2484,
+        "comments": 1255,
         "discussion": "https://news.ycombinator.com/item?id=50906571"
       },
       "heat": 85.0,
-      "metric_label": "HN 2473점 · 댓글 1243",
+      "metric_label": "HN 2484점 · 댓글 1255",
       "rank": 7
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "생산성",
-      "title": "Willow Notetaker",
-      "title_ko": "Willow Notetaker",
-      "summary_ko": "봇을 초대하지 않고 회의록 작성",
-      "summary_original": "Take meeting notes without inviting a bot",
-      "url": "https://www.producthunt.com/products/willow-voice",
-      "published": "2026-12-15T19:12:05-08:00",
+      "category": "AI",
+      "title": "Paradev Cloud",
+      "title_ko": "Paradev Cloud",
+      "summary_ko": "클라우드 작업 공간에서 코딩 에이전트 실행",
+      "summary_original": "Run your coding agents in cloud workspaces",
+      "url": "https://www.producthunt.com/products/superset-5",
+      "published": "2026-12-08T16:08:54-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -161,12 +161,12 @@
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "published": "2026-12-17",
       "metric": {
-        "points": 830,
-        "stars": 2553,
+        "points": 825,
+        "stars": 2653,
         "language": "Rust"
       },
       "heat": 92,
-      "metric_label": "오늘 +830★ · 누적 2,553★ · Rust",
+      "metric_label": "오늘 +825★ · 누적 2,653★ · Rust",
       "rank": 9
     },
     {
@@ -180,24 +180,24 @@
       "url": "https://news.ycombinator.com/item?id=50905886",
       "published": "2026-12-15T15:10:39Z",
       "metric": {
-        "points": 127,
-        "comments": 60,
+        "points": 128,
+        "comments": 62,
         "discussion": "https://news.ycombinator.com/item?id=50905886"
       },
       "heat": 82,
-      "metric_label": "Show HN · 127점 · 댓글 60",
+      "metric_label": "Show HN · 128점 · 댓글 62",
       "rank": 10
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "AI",
-      "title": "RTX 4090 두 장으로 샤워용 물을 데우고 AI를 실행하는 월 799달러짜리 온수기",
-      "title_ko": "RTX 4090 두 장으로 샤워용 물을 데우고 AI를 실행하는 월 799달러짜리 온수기",
-      "summary_ko": "Superheat가 AI 연산과정에서 발생하는 GPU 폐열로 가정용 온수를 만드는 I2C 시제품을 공개함",
-      "summary_original": "Superheat가 AI 연산과정에서 발생하는 GPU 폐열로 가정용 온수를 만드는 I2C 시제품을 공개함",
-      "url": "https://news.hada.io/topic?id=39136",
-      "published": "2026-12-17T05:51:03+09:00",
+      "title": "풀 리퀘스트를 없애고 장점만 남기기",
+      "title_ko": "풀 리퀘스트를 없애고 장점만 남기기",
+      "summary_ko": "Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중",
+      "summary_original": "Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중",
+      "url": "https://news.hada.io/topic?id=39149",
+      "published": "2026-12-17T09:50:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -217,24 +217,24 @@
       "url": "https://openintelligence.foundation/protect-open-models/",
       "published": "2026-12-16T00:36:57Z",
       "metric": {
-        "points": 1148,
-        "comments": 390,
+        "points": 1169,
+        "comments": 396,
         "discussion": "https://news.ycombinator.com/item?id=50913048"
       },
-      "heat": 77.4,
-      "metric_label": "HN 1148점 · 댓글 390",
+      "heat": 78.45,
+      "metric_label": "HN 1169점 · 댓글 396",
       "rank": 12
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "Kea by Heard Labs",
-      "title_ko": "Kea by Heard Labs",
-      "summary_ko": "일을 처리하는 AI 팀원",
-      "summary_original": "Your AI teammate who gets stuff done",
-      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
-      "published": "2026-12-14T22:21:12-08:00",
+      "category": "트렌드",
+      "title": "Insta360 Toast",
+      "title_ko": "Insta360 Toast",
+      "summary_ko": "어디서나 업데이트할 수 있는 작은 컬러 E 잉크 사진 프레임",
+      "summary_original": "A tiny color E Ink photo frame you can update from anywhere",
+      "url": "https://www.producthunt.com/products/insta-360",
+      "published": "2026-12-15T21:07:47-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -254,43 +254,43 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "published": "2026-12-17",
       "metric": {
-        "points": 2126,
-        "stars": 108450,
+        "points": 2118,
+        "stars": 108714,
         "language": "TypeScript"
       },
       "heat": 89,
-      "metric_label": "오늘 +2,126★ · 누적 108,450★ · TypeScript",
+      "metric_label": "오늘 +2,118★ · 누적 108,714★ · TypeScript",
       "rank": 14
     },
     {
       "source": "showhn",
       "source_label": "Show HN",
-      "category": "트렌드",
-      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "title_ko": "[Show HN] Undertone – 초음파에 가까운 소리를 사용하는 오프라인 암호화 메시징",
+      "category": "AI",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "title_ko": "[Show HN] 나는 80세이고 AI로 지혜 놀이터를 만들었습니다",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://sparkyniner.github.io/undertone/",
-      "published": "2026-12-16T04:43:43Z",
+      "url": "https://wisdomtable.ai/",
+      "published": "2026-12-16T23:02:25Z",
       "metric": {
-        "points": 118,
-        "comments": 28,
-        "discussion": "https://news.ycombinator.com/item?id=50914988"
+        "points": 126,
+        "comments": 27,
+        "discussion": "https://news.ycombinator.com/item?id=50927560"
       },
       "heat": 79,
-      "metric_label": "Show HN · 118점 · 댓글 28",
+      "metric_label": "Show HN · 126점 · 댓글 27",
       "rank": 15
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "AI",
-      "title": "신형 DeepSeek Flash, Requesty 코딩 벤치마크에서 Sonnet 5.5, GPT-6 Astra와 동률, 비용 효율은 앞서",
-      "title_ko": "신형 DeepSeek Flash, Requesty 코딩 벤치마크에서 Sonnet 5.5, GPT-6 Astra와 동률, 비용 효율은 앞서",
-      "summary_ko": "DeepSeek V4.1 Flash 1214 가 실제 Go 백엔드 작업 129개 중 113개(87.6%)를 해결해 Claude Sonnet 5.5, GPT-6 Astra와 함께 36개 모델 중 공동 4위를 기록함",
-      "summary_original": "DeepSeek V4.1 Flash 1214 가 실제 Go 백엔드 작업 129개 중 113개(87.6%)를 해결해 Claude Sonnet 5.5, GPT-6 Astra와 함께 36개 모델 중 공동 4위를 기록함",
-      "url": "https://news.hada.io/topic?id=39135",
-      "published": "2026-12-17T05:48:03+09:00",
+      "title": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
+      "title_ko": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
+      "summary_ko": "사람들이 Claude로 써서 보내는 장문의 글 이 감당할 수 없을 만큼 쏟아지고 있음",
+      "summary_original": "사람들이 Claude로 써서 보내는 장문의 글 이 감당할 수 없을 만큼 쏟아지고 있음",
+      "url": "https://news.hada.io/topic?id=39148",
+      "published": "2026-12-17T09:41:03+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -303,31 +303,31 @@
       "source": "hackernews",
       "source_label": "Hacker News",
       "category": "AI",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "title_ko": "DeepSeek-v4.1-Flash-1214",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "title_ko": "Opensky - OpenAI Skydive의 오픈 소스 대안",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "published": "2026-12-14T12:40:17Z",
+      "url": "https://github.com/saadkamal/opensky",
+      "published": "2026-12-16T15:19:06Z",
       "metric": {
-        "points": 2356,
-        "comments": 1008,
-        "discussion": "https://news.ycombinator.com/item?id=50889013"
+        "points": 441,
+        "comments": 115,
+        "discussion": "https://news.ycombinator.com/item?id=50920909"
       },
-      "heat": 75.0,
-      "metric_label": "HN 2356점 · 댓글 1008",
+      "heat": 77.05,
+      "metric_label": "HN 441점 · 댓글 115",
       "rank": 17
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "개발도구",
-      "title": "Anime.js Editor",
-      "title_ko": "Anime.js Editor",
-      "summary_ko": "웹용 애니메이션 편집기",
-      "summary_original": "Animation editor for the web",
-      "url": "https://www.producthunt.com/products/anime-js-editor",
-      "published": "2026-12-09T04:49:22-08:00",
+      "category": "AI",
+      "title": "Kea by Heard Labs",
+      "title_ko": "Kea by Heard Labs",
+      "summary_ko": "일을 처리하는 AI 팀원",
+      "summary_original": "Your AI teammate who gets stuff done",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "published": "2026-12-14T22:21:12-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -347,43 +347,43 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "published": "2026-12-17",
       "metric": {
-        "points": 899,
-        "stars": 71196,
+        "points": 753,
+        "stars": 71425,
         "language": "HTML"
       },
       "heat": 86,
-      "metric_label": "오늘 +899★ · 누적 71,196★ · HTML",
+      "metric_label": "오늘 +753★ · 누적 71,425★ · HTML",
       "rank": 19
     },
     {
       "source": "showhn",
       "source_label": "Show HN",
-      "category": "생산성",
-      "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
-      "title_ko": "[Show HN] 이메일 뒤에 있는 사람을 알아내는 Gmail 확장 프로그램을 만들었습니다.",
+      "category": "트렌드",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "title_ko": "[Show HN] Undertone – 초음파에 가까운 소리를 사용하는 오프라인 암호화 메시징",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
-      "published": "2026-12-16T13:10:15Z",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "published": "2026-12-16T04:43:43Z",
       "metric": {
-        "points": 104,
-        "comments": 6,
-        "discussion": "https://news.ycombinator.com/item?id=50919111"
+        "points": 121,
+        "comments": 30,
+        "discussion": "https://news.ycombinator.com/item?id=50914988"
       },
       "heat": 76,
-      "metric_label": "Show HN · 104점 · 댓글 6",
+      "metric_label": "Show HN · 121점 · 댓글 30",
       "rank": 20
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "트렌드",
-      "title": "Anna's Archive의 끝",
-      "title_ko": "Anna's Archive의 끝",
-      "summary_ko": "Anna's Archive 운영팀이 서버와 데이터에 접근할 수 없게 돼 서비스가 종료될 가능성이 큼",
-      "summary_original": "Anna's Archive 운영팀이 서버와 데이터에 접근할 수 없게 돼 서비스가 종료될 가능성이 큼",
-      "url": "https://news.hada.io/topic?id=39134",
-      "published": "2026-12-17T05:45:03+09:00",
+      "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
+      "title_ko": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
+      "summary_ko": "GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리할 수 있도록 설계한 3,200만 파라미터 규모의 초경량 문서 파싱 모델",
+      "summary_original": "GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리할 수 있도록 설계한 3,200만 파라미터 규모의 초경량 문서 파싱 모델",
+      "url": "https://news.hada.io/topic?id=39147",
+      "published": "2026-12-17T09:40:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -396,31 +396,31 @@
       "source": "hackernews",
       "source_label": "Hacker News",
       "category": "트렌드",
-      "title": "Skydive",
-      "title_ko": "Skydive",
+      "title": "The end of Anna's Archive",
+      "title_ko": "안나의 아카이브 종료",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://openai.com/index/meet-skydive/",
-      "published": "2026-12-14T19:02:44Z",
+      "url": "https://annas-archive.gl/",
+      "published": "2026-12-16T18:58:40Z",
       "metric": {
-        "points": 1688,
-        "comments": 1476,
-        "discussion": "https://news.ycombinator.com/item?id=50895017"
+        "points": 2443,
+        "comments": 590,
+        "discussion": "https://news.ycombinator.com/item?id=50924202"
       },
       "heat": 75.0,
-      "metric_label": "HN 1688점 · 댓글 1476",
+      "metric_label": "HN 2443점 · 댓글 590",
       "rank": 22
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "앱·디자인",
-      "title": "Tempo",
-      "title_ko": "Tempo",
-      "summary_ko": "프로덕션 코드와 함께 작동하는 디자인 캔버스",
-      "summary_original": "A design canvas that works with production code",
-      "url": "https://www.producthunt.com/products/tempo-labs",
-      "published": "2026-12-14T09:48:12-08:00",
+      "category": "개발도구",
+      "title": "Cra",
+      "title_ko": "Cra",
+      "summary_ko": "Arc와 동일한 기능을 갖춘 오픈 소스 브라우저",
+      "summary_original": "The open-source browser with the same features from Arc",
+      "url": "https://www.producthunt.com/products/cra",
+      "published": "2026-12-15T06:52:58-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -441,23 +441,23 @@
       "published": "2026-12-17",
       "metric": {
         "points": 1313,
-        "stars": 349506,
+        "stars": 349727,
         "language": "Shell"
       },
       "heat": 83,
-      "metric_label": "오늘 +1,313★ · 누적 349,506★ · Shell",
+      "metric_label": "오늘 +1,313★ · 누적 349,727★ · Shell",
       "rank": 24
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "트렌드",
-      "title": "MacKenzie Scott, Feeding America에 10억 달러 기부",
-      "title_ko": "MacKenzie Scott, Feeding America에 10억 달러 기부",
-      "summary_ko": "MacKenzie Scott이 미국의 기아 문제 해결을 위해 기부한 총 10억 7,500만 달러는 Feeding America 설립 이래 최대 규모임",
-      "summary_original": "MacKenzie Scott이 미국의 기아 문제 해결을 위해 기부한 총 10억 7,500만 달러는 Feeding America 설립 이래 최대 규모임",
-      "url": "https://news.hada.io/topic?id=39133",
-      "published": "2026-12-17T04:54:56+09:00",
+      "category": "AI",
+      "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩에이전트",
+      "title_ko": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩에이전트",
+      "summary_ko": "rust로 만들어서 가볍고 빠릅니다.",
+      "summary_original": "rust로 만들어서 가볍고 빠릅니다.",
+      "url": "https://news.hada.io/topic?id=39146",
+      "published": "2026-12-17T09:34:59+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -469,32 +469,32 @@
     {
       "source": "hackernews",
       "source_label": "Hacker News",
-      "category": "트렌드",
-      "title": "The end of Anna's Archive",
-      "title_ko": "안나의 아카이브 종료",
+      "category": "AI",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "title_ko": "DeepSeek-v4.1-Flash-1214",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://annas-archive.gl/",
-      "published": "2026-12-16T18:58:40Z",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "published": "2026-12-14T12:40:17Z",
       "metric": {
-        "points": 1556,
-        "comments": 351,
-        "discussion": "https://news.ycombinator.com/item?id=50924202"
+        "points": 2359,
+        "comments": 1010,
+        "discussion": "https://news.ycombinator.com/item?id=50889013"
       },
       "heat": 75.0,
-      "metric_label": "HN 1556점 · 댓글 351",
+      "metric_label": "HN 2359점 · 댓글 1010",
       "rank": 26
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "SparrowCRM",
-      "title_ko": "SparrowCRM",
-      "summary_ko": "고객을 조사하고, 접근하고, 유지하기 위한 통합 컨텍스트 AI CRM",
-      "summary_original": "Unified context AI CRM to research, reach & retain customers",
-      "url": "https://www.producthunt.com/products/sparrowcrm",
-      "published": "2026-12-04T05:04:37-08:00",
+      "category": "수익화·SaaS",
+      "title": "G-MOS",
+      "title_ko": "G-MOS",
+      "summary_ko": "제품 피드에서 자동 업데이트되는 광고 크리에이티브를 생성하세요.",
+      "summary_original": "Create self-updating ad creatives from your product feed",
+      "url": "https://www.producthunt.com/products/g-mos",
+      "published": "2026-11-19T03:58:50-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -514,24 +514,24 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "published": "2026-12-17",
       "metric": {
-        "points": 2615,
-        "stars": 17790,
+        "points": 2614,
+        "stars": 18067,
         "language": "Python"
       },
       "heat": 80,
-      "metric_label": "오늘 +2,615★ · 누적 17,790★ · Python",
+      "metric_label": "오늘 +2,614★ · 누적 18,067★ · Python",
       "rank": 28
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "AI",
-      "title": "AI는 효과적인 문제 해결에 관한 수십 년간의 연구 결과를 거스른다",
-      "title_ko": "AI는 효과적인 문제 해결에 관한 수십 년간의 연구 결과를 거스른다",
-      "summary_ko": "50년 넘게 이어진 연구에 따르면 대부분의 문제에서 가장 어려운 단계는 풀어야 할 문제를 찾고 정의하는 일 이지만, 현재 AI 모델은 이미 명확히 정의된 문제를 풀도록 훈련됨",
-      "summary_original": "50년 넘게 이어진 연구에 따르면 대부분의 문제에서 가장 어려운 단계는 풀어야 할 문제를 찾고 정의하는 일 이지만, 현재 AI 모델은 이미 명확히 정의된 문제를 풀도록 훈련됨",
-      "url": "https://news.hada.io/topic?id=39132",
-      "published": "2026-12-17T04:51:56+09:00",
+      "category": "트렌드",
+      "title": "Sculta - AI에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
+      "title_ko": "Sculta - AI에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
+      "summary_ko": "AI에이전트가 3D 모델을 생성하고, 검증하고, 수정하는과정을 자동화할 수 있도록 처음부터 Rust로 구현한 오픈소스 엔진",
+      "summary_original": "AI에이전트가 3D 모델을 생성하고, 검증하고, 수정하는과정을 자동화할 수 있도록 처음부터 Rust로 구현한 오픈소스 엔진",
+      "url": "https://news.hada.io/topic?id=39145",
+      "published": "2026-12-17T09:30:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -543,13 +543,13 @@
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "트렌드",
-      "title": "Insta360 Toast",
-      "title_ko": "Insta360 Toast",
-      "summary_ko": "어디서나 업데이트할 수 있는 작은 컬러 E 잉크 사진 프레임",
-      "summary_original": "A tiny color E Ink photo frame you can update from anywhere",
-      "url": "https://www.producthunt.com/products/insta-360",
-      "published": "2026-12-15T21:07:47-08:00",
+      "category": "생산성",
+      "title": "Willow Notetaker",
+      "title_ko": "Willow Notetaker",
+      "summary_ko": "봇을 초대하지 않고 회의록 작성",
+      "summary_original": "Take meeting notes without inviting a bot",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "published": "2026-12-15T19:12:05-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -569,24 +569,24 @@
       "url": "https://github.com/Zaneris/passenger",
       "published": "2026-12-17",
       "metric": {
-        "points": 521,
-        "stars": 1857,
+        "points": 523,
+        "stars": 1921,
         "language": "C#"
       },
       "heat": 77,
-      "metric_label": "오늘 +521★ · 누적 1,857★ · C#",
+      "metric_label": "오늘 +523★ · 누적 1,921★ · C#",
       "rank": 31
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "트렌드",
-      "title": "유닉스 동적 링커를 C 라이브러리에서 분리하기",
-      "title_ko": "유닉스 동적 링커를 C 라이브러리에서 분리하기",
-      "summary_ko": "애플리케이션이 자체로더를 사용하면서도 시스템의 C 라이브러리(libc)를 그대로 쓸 수 있도록 16개 공통 함수로 구성된 공개 인터페이스를 설계함",
-      "summary_original": "애플리케이션이 자체로더를 사용하면서도 시스템의 C 라이브러리(libc)를 그대로 쓸 수 있도록 16개 공통 함수로 구성된 공개 인터페이스를 설계함",
-      "url": "https://news.hada.io/topic?id=39131",
-      "published": "2026-12-17T04:48:56+09:00",
+      "category": "AI",
+      "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성에이전트용 모델과 전이중 영상 대화 모델",
+      "title_ko": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성에이전트용 모델과 전이중 영상 대화 모델",
+      "summary_ko": "Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 Gemini Live 1과 주로 영어에 최적화한 Gemini Live Duplex 1을 공개함",
+      "summary_original": "Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 Gemini Live 1과 주로 영어에 최적화한 Gemini Live Duplex 1을 공개함",
+      "url": "https://news.hada.io/topic?id=39142",
+      "published": "2026-12-17T07:47:04+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -598,13 +598,13 @@
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "수익화·SaaS",
-      "title": "G-MOS",
-      "title_ko": "G-MOS",
-      "summary_ko": "제품 피드에서 자동 업데이트되는 광고 크리에이티브를 생성하세요.",
-      "summary_original": "Create self-updating ad creatives from your product feed",
-      "url": "https://www.producthunt.com/products/g-mos",
-      "published": "2026-11-19T03:58:50-08:00",
+      "category": "생산성",
+      "title": "Sunflower",
+      "title_ko": "Sunflower",
+      "summary_ko": "나에게 꼭 맞는 조용한 받은편지함",
+      "summary_original": "A calm inbox that works, for you",
+      "url": "https://www.producthunt.com/products/sunflower-3",
+      "published": "2026-12-08T19:01:02-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -619,27 +619,27 @@
       "category": "개발도구",
       "title": "horizon-rust/horizon",
       "title_ko": "horizon-rust/horizon",
-      "summary_ko": "Rust로 재작성된 Minecraft 26.3.",
+      "summary_ko": "Rust로 다시 작성된 Minecraft 26.3.",
       "summary_original": "Minecraft 26.3 rewritten in Rust.",
       "url": "https://github.com/horizon-rust/horizon",
       "published": "2026-12-17",
       "metric": {
         "points": 1040,
-        "stars": 14771,
+        "stars": 14871,
         "language": "Rust"
       },
       "heat": 74,
-      "metric_label": "오늘 +1,040★ · 누적 14,771★ · Rust",
+      "metric_label": "오늘 +1,040★ · 누적 14,871★ · Rust",
       "rank": 34
     }
   ],
   "categories": {
-    "트렌드": 10,
-    "개발도구": 7,
-    "AI": 12,
-    "앱·디자인": 2,
-    "생산성": 2,
-    "수익화·SaaS": 1
+    "트렌드": 8,
+    "개발도구": 6,
+    "AI": 16,
+    "앱·디자인": 1,
+    "수익화·SaaS": 1,
+    "생산성": 2
   },
   "sources": [
     {
@@ -674,13 +674,13 @@
     }
   ],
   "translation": {
-    "google": 24,
+    "google": 25,
     "mymemory": 0,
     "skipped_ko": 0,
     "failed": 0
   },
   "stats": {
     "errors": [],
-    "requests": 36
+    "requests": 37
   }
 }
