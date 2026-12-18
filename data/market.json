@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T11:45:17+09:00",
-  "date_kst": "2026-12-17",
+  "generated_at": "2026-12-18T10:43:15+09:00",
+  "date_kst": "2026-12-18",
   "indices_us": [
     {
       "name": "S&P 500",
       "short": "S&P500",
       "symbol": "^GSPC",
-      "value": 6974.08,
-      "change": 80.62,
-      "change_pct": 1.17,
+      "value": 7196.6,
+      "change": 222.52,
+      "change_pct": 3.19,
       "direction": "up",
-      "as_of": "2026-12-16T16:36:38-05:00",
+      "as_of": "2026-12-17T17:04:54-05:00",
       "market_status": "CLOSE",
       "source": "네이버 금융 (미국지수)"
     },
@@ -18,11 +18,11 @@
       "name": "나스닥",
       "short": "NASDAQ",
       "symbol": "^IXIC",
-      "value": 23448.5,
-      "change": 342.07,
-      "change_pct": 1.48,
+      "value": 24420.18,
+      "change": 971.68,
+      "change_pct": 4.14,
       "direction": "up",
-      "as_of": "2026-12-16T17:15:59-05:00",
+      "as_of": "2026-12-17T17:15:59-05:00",
       "market_status": "CLOSE",
       "source": "네이버 금융 (미국지수)"
     },
@@ -30,11 +30,11 @@
       "name": "다우",
       "short": "DOW",
       "symbol": "^DJI",
-      "value": 47916.42,
-      "change": 202.91,
-      "change_pct": 0.43,
+      "value": 48973.79,
+      "change": 1057.37,
+      "change_pct": 2.21,
       "direction": "up",
-      "as_of": "2026-12-16T16:36:46-05:00",
+      "as_of": "2026-12-17T17:04:58-05:00",
       "market_status": "CLOSE",
       "source": "네이버 금융 (미국지수)"
     }
@@ -43,11 +43,11 @@
     "name": "코스피",
     "short": "KOSPI",
     "symbol": "^KS11",
-    "value": 5147.92,
-    "change": 108.23,
-    "change_pct": 2.15,
+    "value": 5181.01,
+    "change": 27.35,
+    "change_pct": 0.53,
     "direction": "up",
-    "as_of": "2026-12-17T11:45:19+09:00",
+    "as_of": "2026-12-18T10:43:18+09:00",
     "market_status": "OPEN",
     "source": "네이버 금융 (국내지수)"
   },
@@ -55,21 +55,21 @@
     "name": "원/달러",
     "short": "USD/KRW",
     "symbol": "USDKRW",
-    "value": 1347.8,
-    "change": -8.7,
-    "change_pct": -0.64,
-    "direction": "down",
-    "as_of": "2026-12-17T11:42:23+09:00",
+    "value": 1341.9,
+    "change": 0.1,
+    "change_pct": 0.01,
+    "direction": "up",
+    "as_of": "2026-12-18T10:41:33+09:00",
     "market_status": "OPEN",
     "source": "네이버 금융 (하나은행 고시)"
   },
   "headline": [
     "뉴욕 3대 지수 모두 상승 마감",
-    "S&P 500 6,974.08 (+1.17%)",
-    "나스닥 23,448.50 (+1.48%)",
-    "다우 47,916.42 (+0.43%)",
-    "원/달러 1,347.80원 (-0.64%)",
-    "코스피 5,147.92 (+2.15%)"
+    "S&P 500 7,196.60 (+3.19%)",
+    "나스닥 24,420.18 (+4.14%)",
+    "다우 48,973.79 (+2.21%)",
+    "원/달러 1,341.90원 (+0.01%)",
+    "코스피 5,181.01 (+0.53%)"
   ],
   "ipo": {
     "week_start": "2026-12-14",
@@ -87,7 +87,7 @@
         "broker": "한국투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2356&l=",
         "status": "청약 마감",
-        "d_day": -6,
+        "d_day": -7,
         "progress_day": null
       },
       {
@@ -101,7 +101,7 @@
         "broker": "미래에셋증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2362&l=",
         "status": "청약 마감",
-        "d_day": -3,
+        "d_day": -4,
         "progress_day": null
       },
       {
@@ -115,7 +115,7 @@
         "broker": "삼성증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2341&l=",
         "status": "청약 마감",
-        "d_day": -3,
+        "d_day": -4,
         "progress_day": null
       }
     ],
@@ -131,7 +131,7 @@
         "broker": "BNK투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2365&l=",
         "status": "청약 예정",
-        "d_day": 25,
+        "d_day": 24,
         "progress_day": null
       },
       {
@@ -145,7 +145,7 @@
         "broker": "대신증권,NH투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2366&l=",
         "status": "청약 예정",
-        "d_day": 27,
+        "d_day": 26,
         "progress_day": null
       },
       {
@@ -159,7 +159,7 @@
         "broker": "신한투자증권,대신증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2360&l=",
         "status": "청약 예정",
-        "d_day": 32,
+        "d_day": 31,
         "progress_day": null
       },
       {
@@ -173,7 +173,7 @@
         "broker": "한국투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2361&l=",
         "status": "청약 예정",
-        "d_day": 33,
+        "d_day": 32,
         "progress_day": null
       },
       {
@@ -187,7 +187,7 @@
         "broker": "KB증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2348&l=",
         "status": "청약 예정",
-        "d_day": 35,
+        "d_day": 34,
         "progress_day": null
       },
       {
@@ -201,7 +201,7 @@
         "broker": "NH투자증권,유진투자증권,BNK투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2364&l=",
         "status": "청약 예정",
-        "d_day": 39,
+        "d_day": 38,
         "progress_day": null
       },
       {
@@ -215,7 +215,7 @@
         "broker": "한국투자증권,유안타증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2363&l=",
         "status": "청약 예정",
-        "d_day": 40,
+        "d_day": 39,
         "progress_day": null
       }
     ],
@@ -224,10 +224,10 @@
         "name": "우리투자스팩1호",
         "listing_date": "2026-12-14",
         "listing_text": "2026/12/14",
-        "price": "1,857",
-        "change_pct": "-0.05%",
+        "price": "1,860",
+        "change_pct": "0.16%",
         "ipo_price": "2,000",
-        "vs_ipo": "-7.15%",
+        "vs_ipo": "-7%",
         "status": "상장",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2354&l="
       },
@@ -236,10 +236,10 @@
         "listing_date": "2026-12-18",
         "listing_text": "2026/12/18",
         "price": null,
-        "change_pct": null,
+        "change_pct": "0.00%",
         "ipo_price": "10,000",
         "vs_ipo": null,
-        "status": "상장 예정",
+        "status": "상장",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2358&l="
       }
     ],
