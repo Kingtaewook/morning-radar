@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T10:43:28+09:00",
-  "date_kst": "2026-12-18",
+  "generated_at": "2026-12-19T10:38:11+09:00",
+  "date_kst": "2026-12-19",
   "items": [
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "트렌드",
-      "title": "Keycloak 인증 우회 및 계정 탈취 취약점",
-      "title_ko": "Keycloak 인증 우회 및 계정 탈취 취약점",
-      "summary_ko": "Keycloak 인증 우회 및 계정 탈취 취약점",
-      "summary_original": "Keycloak 인증 우회 및 계정 탈취 취약점",
-      "url": "https://news.hada.io/topic?id=39200",
-      "published": "2026-12-18T10:10:35+09:00",
+      "category": "AI",
+      "title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
+      "title_ko": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
+      "summary_ko": "금융팀용 AI 도구를 만드는 스타트업 Windkey의 창업자 Abraham Thomas 가 Anthropic과 OpenAI도 탐낼 만큼 큰 시장에서 스타트업이 경쟁할 방법을 정리",
+      "summary_original": "금융팀용 AI 도구를 만드는 스타트업 Windkey의 창업자 Abraham Thomas 가 Anthropic과 OpenAI도 탐낼 만큼 큰 시장에서 스타트업이 경쟁할 방법을 정리",
+      "url": "https://news.hada.io/topic?id=39276",
+      "published": "2026-12-19T10:20:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -23,32 +23,32 @@
     {
       "source": "hackernews",
       "source_label": "Hacker News",
-      "category": "앱·디자인",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "title_ko": "연구원, Apple 응답 없이 iOS 제로데이 출시",
+      "category": "AI",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "title_ko": "Opensky – OpenAI Skydive의 오픈 소스 대안",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "published": "2026-12-15T16:03:32Z",
+      "url": "https://github.com/saadkamal/opensky",
+      "published": "2026-12-16T15:19:06Z",
       "metric": {
-        "points": 2508,
-        "comments": 1278,
-        "discussion": "https://news.ycombinator.com/item?id=50906571"
+        "points": 605,
+        "comments": 158,
+        "discussion": "https://news.ycombinator.com/item?id=50920909"
       },
-      "heat": 85.0,
-      "metric_label": "HN 2508점 · 댓글 1278",
+      "heat": 85.25,
+      "metric_label": "HN 605점 · 댓글 158",
       "rank": 2
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "트렌드",
-      "title": "Tonen",
-      "title_ko": "Tonen",
-      "summary_ko": "웹사이트와 프로토타입에 직접 댓글 달기",
-      "summary_original": "Comments directly on your websites and prototypes",
-      "url": "https://www.producthunt.com/products/tonen",
-      "published": "2026-12-16T01:16:34-08:00",
+      "category": "AI",
+      "title": "Agentcall",
+      "title_ko": "Agentcall",
+      "summary_ko": "AI 에이전트가 회의에 참여하고 90개 이상의 언어를 구사합니다.",
+      "summary_original": "Your AI agents join meetings and speak 90+ languages",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "published": "2026-12-11T00:59:36-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -61,50 +61,50 @@
       "source": "github",
       "source_label": "GitHub Trending",
       "category": "AI",
-      "title": "openai/plugins",
-      "title_ko": "openai/plugins",
-      "summary_ko": "OpenAI 플러그인",
-      "summary_original": "OpenAI Plugins",
-      "url": "https://github.com/openai/plugins",
-      "published": "2026-12-18",
+      "title": "mattpocock/skills",
+      "title_ko": "mattpocock/skills",
+      "summary_ko": "실제 엔지니어를 위한 기술. 내 .agents 디렉토리에서 바로.",
+      "summary_original": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "published": "2026-12-19",
       "metric": {
-        "points": 1248,
-        "stars": 11284,
-        "language": "JavaScript"
+        "points": 1243,
+        "stars": 352079,
+        "language": "Shell"
       },
       "heat": 95,
-      "metric_label": "오늘 +1,248★ · 누적 11,284★ · JavaScript",
+      "metric_label": "오늘 +1,243★ · 누적 352,079★ · Shell",
       "rank": 4
     },
     {
       "source": "showhn",
       "source_label": "Show HN",
-      "category": "AI",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "title_ko": "[Show HN] 나는 80세이고 AI로 지혜 놀이터를 만들었습니다",
+      "category": "트렌드",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "title_ko": "[Show HN] Mistral 5 Nano(95B)를 탑재한 RTX 3090 1개에서 107.9tok/s",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://wisdomtable.ai/",
-      "published": "2026-12-16T23:02:25Z",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "published": "2026-12-18T19:57:18Z",
       "metric": {
-        "points": 476,
-        "comments": 141,
-        "discussion": "https://news.ycombinator.com/item?id=50927560"
+        "points": 204,
+        "comments": 75,
+        "discussion": "https://news.ycombinator.com/item?id=50956530"
       },
       "heat": 85,
-      "metric_label": "Show HN · 476점 · 댓글 141",
+      "metric_label": "Show HN · 204점 · 댓글 75",
       "rank": 5
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "트렌드",
-      "title": "초기 스타트업은 언제부터 광고비를 써야 할까?",
-      "title_ko": "초기 스타트업은 언제부터 광고비를 써야 할까?",
-      "summary_ko": "HubSpot에서 10년간 유료 광고를 맡았던 렉스 겔브는 목표 고객을 정하고 그 고객들이 제품을 계속 쓰는지 확인한 뒤 광고를 시험해 보라고 권함",
-      "summary_original": "HubSpot에서 10년간 유료 광고를 맡았던 렉스 겔브는 목표 고객을 정하고 그 고객들이 제품을 계속 쓰는지 확인한 뒤 광고를 시험해 보라고 권함",
-      "url": "https://news.hada.io/topic?id=39199",
-      "published": "2026-12-18T10:10:03+09:00",
+      "category": "AI",
+      "title": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
+      "title_ko": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
+      "summary_ko": "Battery Ventures의 2026 AI 현황 보고서에 따르면 AI 선도 기업이 연환산 매출 10억 달러에 도달하는 데 걸린 시간은 인터넷과 클라우드 선도 기업의 3분의 1, 당시 직원 수는 5분의 1 수준이었음",
+      "summary_original": "Battery Ventures의 2026 AI 현황 보고서에 따르면 AI 선도 기업이 연환산 매출 10억 달러에 도달하는 데 걸린 시간은 인터넷과 클라우드 선도 기업의 3분의 1, 당시 직원 수는 5분의 1 수준이었음",
+      "url": "https://news.hada.io/topic?id=39275",
+      "published": "2026-12-19T10:10:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -112,192 +112,6 @@
       "heat": 99,
       "metric_label": "GeekNews 인기글",
       "rank": 6
-    },
-    {
-      "source": "hackernews",
-      "source_label": "Hacker News",
-      "category": "AI",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "title_ko": "Opensky - OpenAI Skydive의 오픈 소스 대안",
-      "summary_ko": "",
-      "summary_original": "",
-      "url": "https://github.com/saadkamal/opensky",
-      "published": "2026-12-16T15:19:06Z",
-      "metric": {
-        "points": 591,
-        "comments": 154,
-        "discussion": "https://news.ycombinator.com/item?id=50920909"
-      },
-      "heat": 84.55,
-      "metric_label": "HN 591점 · 댓글 154",
-      "rank": 7
-    },
-    {
-      "source": "producthunt",
-      "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "Bug Scouts",
-      "title_ko": "Bug Scouts",
-      "summary_ko": "에이전트는 모든 사용자 여정을 매핑하고 숨겨진 버그를 찾습니다.",
-      "summary_original": "Agents map every user journey and hunt for hidden bugs",
-      "url": "https://www.producthunt.com/products/qa-tech",
-      "published": "2026-12-15T02:31:53-08:00",
-      "metric": {
-        "points": null,
-        "comments": null
-      },
-      "heat": 89,
-      "metric_label": "Product Hunt 신규 출시",
-      "rank": 8
-    },
-    {
-      "source": "github",
-      "source_label": "GitHub Trending",
-      "category": "AI",
-      "title": "mattpocock/skills",
-      "title_ko": "mattpocock/skills",
-      "summary_ko": "실제 엔지니어를 위한 기술. 내 .agents 디렉토리에서 바로.",
-      "summary_original": "Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills",
-      "published": "2026-12-18",
-      "metric": {
-        "points": 1347,
-        "stars": 350890,
-        "language": "Shell"
-      },
-      "heat": 92,
-      "metric_label": "오늘 +1,347★ · 누적 350,890★ · Shell",
-      "rank": 9
-    },
-    {
-      "source": "showhn",
-      "source_label": "Show HN",
-      "category": "트렌드",
-      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "title_ko": "[Show HN] Undertone – 초음파에 가까운 소리를 사용하는 오프라인 암호화 메시징",
-      "summary_ko": "",
-      "summary_original": "",
-      "url": "https://sparkyniner.github.io/undertone/",
-      "published": "2026-12-16T04:43:43Z",
-      "metric": {
-        "points": 123,
-        "comments": 34,
-        "discussion": "https://news.ycombinator.com/item?id=50914988"
-      },
-      "heat": 82,
-      "metric_label": "Show HN · 123점 · 댓글 34",
-      "rank": 10
-    },
-    {
-      "source": "geeknews",
-      "source_label": "GeekNews",
-      "category": "트렌드",
-      "title": "회사를 좋은 조건에 팔려면, 팔지 않아도 되는 회사를 만들어라",
-      "title_ko": "회사를 좋은 조건에 팔려면, 팔지 않아도 되는 회사를 만들어라",
-      "summary_ko": "Smart Bear를 매각하고 WP Engine에서 여러 회사를 인수한 제이슨 코언은 인수 제안이 한 번도 오지 않아도 계속 운영하고 싶은 회사를 만들라고 조언함",
-      "summary_original": "Smart Bear를 매각하고 WP Engine에서 여러 회사를 인수한 제이슨 코언은 인수 제안이 한 번도 오지 않아도 계속 운영하고 싶은 회사를 만들라고 조언함",
-      "url": "https://news.hada.io/topic?id=39198",
-      "published": "2026-12-18T10:00:05+09:00",
-      "metric": {
-        "points": null,
-        "comments": null
-      },
-      "heat": 98,
-      "metric_label": "GeekNews 인기글",
-      "rank": 11
-    },
-    {
-      "source": "hackernews",
-      "source_label": "Hacker News",
-      "category": "개발도구",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "title_ko": "우리는 의회에 오픈 소스와 오픈 웨이트 A.I를 보호할 것을 요청합니다.",
-      "summary_ko": "",
-      "summary_original": "",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "published": "2026-12-16T00:36:57Z",
-      "metric": {
-        "points": 1224,
-        "comments": 409,
-        "discussion": "https://news.ycombinator.com/item?id=50913048"
-      },
-      "heat": 81.2,
-      "metric_label": "HN 1224점 · 댓글 409",
-      "rank": 12
-    },
-    {
-      "source": "producthunt",
-      "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "Gemini Decision 2",
-      "title_ko": "Gemini Decision 2",
-      "summary_ko": "더 빠른 다중 모드 의사결정, AA 의사결정 지수 공동 1위",
-      "summary_original": "Faster multimodal decisions, tied #1 on AA Decision Index",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "published": "2026-12-16T04:45:34-08:00",
-      "metric": {
-        "points": null,
-        "comments": null
-      },
-      "heat": 88,
-      "metric_label": "Product Hunt 신규 출시",
-      "rank": 13
-    },
-    {
-      "source": "github",
-      "source_label": "GitHub Trending",
-      "category": "AI",
-      "title": "shanraisshan/claude-code-best-practice",
-      "title_ko": "shanraisshan/claude-code-best-practice",
-      "summary_ko": "바이브 코딩부터 에이전트 엔지니어링까지 - 연습이 클로드를 완벽하게 만듭니다",
-      "summary_original": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "published": "2026-12-18",
-      "metric": {
-        "points": 1265,
-        "stars": 72554,
-        "language": "HTML"
-      },
-      "heat": 89,
-      "metric_label": "오늘 +1,265★ · 누적 72,554★ · HTML",
-      "rank": 14
-    },
-    {
-      "source": "showhn",
-      "source_label": "Show HN",
-      "category": "생산성",
-      "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
-      "title_ko": "[Show HN] 이메일 뒤에 있는 사람을 알아내는 Gmail 확장 프로그램을 만들었습니다.",
-      "summary_ko": "",
-      "summary_original": "",
-      "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
-      "published": "2026-12-16T13:10:15Z",
-      "metric": {
-        "points": 105,
-        "comments": 6,
-        "discussion": "https://news.ycombinator.com/item?id=50919111"
-      },
-      "heat": 79,
-      "metric_label": "Show HN · 105점 · 댓글 6",
-      "rank": 15
-    },
-    {
-      "source": "geeknews",
-      "source_label": "GeekNews",
-      "category": "AI",
-      "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
-      "title_ko": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
-      "summary_ko": "과거의 매출, 서버 부하, 전력 소비량 등 시간에 따라 변하는 데이터를 기반으로 별도의 학습 없이 미래 수치를 예측 하는 시계열 파운데이션 모델",
-      "summary_original": "과거의 매출, 서버 부하, 전력 소비량 등 시간에 따라 변하는 데이터를 기반으로 별도의 학습 없이 미래 수치를 예측 하는 시계열 파운데이션 모델",
-      "url": "https://news.hada.io/topic?id=39197",
-      "published": "2026-12-18T09:40:02+09:00",
-      "metric": {
-        "points": null,
-        "comments": null
-      },
-      "heat": 97,
-      "metric_label": "GeekNews 인기글",
-      "rank": 16
     },
     {
       "source": "hackernews",
@@ -310,161 +124,87 @@
       "url": "https://annas-archive.gl/",
       "published": "2026-12-16T18:58:40Z",
       "metric": {
-        "points": 3857,
-        "comments": 1079,
+        "points": 3976,
+        "comments": 1086,
         "discussion": "https://news.ycombinator.com/item?id=50924202"
       },
       "heat": 75.0,
-      "metric_label": "HN 3857점 · 댓글 1079",
-      "rank": 17
+      "metric_label": "HN 3976점 · 댓글 1086",
+      "rank": 7
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "개발도구",
-      "title": "Infino for OpenSearch",
-      "title_ko": "Infino for OpenSearch",
-      "summary_ko": "OpenSearch 비용은 1/10입니다. 동일한 API, Lucene 없음",
-      "summary_original": "OpenSearch at 1/10th the cost. Same APIs, no Lucene",
-      "url": "https://www.producthunt.com/products/infino-ai",
-      "published": "2026-12-13T22:30:40-08:00",
+      "category": "AI",
+      "title": "B8Grid",
+      "title_ko": "B8Grid",
+      "summary_ko": "병렬 AI 코딩 에이전트에 대한 소스 제어",
+      "summary_original": "Source control for parallel AI coding agents",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "published": "2026-12-15T20:57:09-08:00",
       "metric": {
         "points": null,
         "comments": null
       },
-      "heat": 87,
+      "heat": 89,
       "metric_label": "Product Hunt 신규 출시",
-      "rank": 18
+      "rank": 8
     },
     {
       "source": "github",
       "source_label": "GitHub Trending",
       "category": "AI",
-      "title": "google-gemini/gemini-skills",
-      "title_ko": "google-gemini/gemini-skills",
-      "summary_ko": "Gemini API, SDK 및 모델/에이전트 상호 작용 기술",
-      "summary_original": "Skills for the Gemini API, SDK and model/agent interactions",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "published": "2026-12-18",
+      "title": "Leonxlnx/cinetic",
+      "title_ko": "Leonxlnx/cinetic",
+      "summary_ko": "코딩 에이전트가 감독한 코드의 영화 개봉 영화 및 모션 디자인.",
+      "summary_original": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "published": "2026-12-19",
       "metric": {
-        "points": 265,
-        "stars": 5987,
-        "language": "Python"
+        "points": 677,
+        "stars": 4065,
+        "language": "TypeScript"
       },
-      "heat": 86,
-      "metric_label": "오늘 +265★ · 누적 5,987★ · Python",
-      "rank": 19
+      "heat": 92,
+      "metric_label": "오늘 +677★ · 누적 4,065★ · TypeScript",
+      "rank": 9
     },
     {
       "source": "showhn",
       "source_label": "Show HN",
-      "category": "트렌드",
-      "title": "Show HN: A relief map you can pour water on",
-      "title_ko": "[Show HN] 물을 부을 수 있는 구호 지도",
+      "category": "AI",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "title_ko": "[Show HN] My DeepSeek 하네스 플러그인: Kanban, Handoff, Sidecar, YAML 워크플로",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://tactile.earth/cloudburst/",
-      "published": "2026-12-16T19:01:09Z",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "published": "2026-12-17T22:30:17Z",
       "metric": {
-        "points": 95,
-        "comments": 14,
-        "discussion": "https://news.ycombinator.com/item?id=50924255"
+        "points": 79,
+        "comments": 15,
+        "discussion": "https://news.ycombinator.com/item?id=50943885"
       },
-      "heat": 76,
-      "metric_label": "Show HN · 95점 · 댓글 14",
-      "rank": 20
+      "heat": 82,
+      "metric_label": "Show HN · 79점 · 댓글 15",
+      "rank": 10
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "트렌드",
-      "title": "Mister Download Manager - 오픈소스로 구현한 Internet Download Manager 대체재",
-      "title_ko": "Mister Download Manager - 오픈소스로 구현한 Internet Download Manager 대체재",
-      "summary_ko": "오랫동안 사용돼 온 다운로드 가속기 Internet Download Manager(IDM)의 사용 경험을 Rust로 처음부터 새롭게 구현",
-      "summary_original": "오랫동안 사용돼 온 다운로드 가속기 Internet Download Manager(IDM)의 사용 경험을 Rust로 처음부터 새롭게 구현",
-      "url": "https://news.hada.io/topic?id=39196",
-      "published": "2026-12-18T09:30:02+09:00",
+      "category": "AI",
+      "title": "AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까? [영상]",
+      "title_ko": "AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까? [영상]",
+      "summary_ko": "HashiCorp 공동 창업자이자 Ghostty 개발자인 Mitchell Hashimoto는 AI 시대에는 신입 엔지니어도 관리자처럼 어떤 일을 맡기고 어디에 직접 개입할지 판단해야 한다고 봄",
+      "summary_original": "HashiCorp 공동 창업자이자 Ghostty 개발자인 Mitchell Hashimoto는 AI 시대에는 신입 엔지니어도 관리자처럼 어떤 일을 맡기고 어디에 직접 개입할지 판단해야 한다고 봄",
+      "url": "https://news.hada.io/topic?id=39274",
+      "published": "2026-12-19T10:00:03+09:00",
       "metric": {
         "points": null,
         "comments": null
       },
-      "heat": 96,
+      "heat": 98,
       "metric_label": "GeekNews 인기글",
-      "rank": 21
-    },
-    {
-      "source": "hackernews",
-      "source_label": "Hacker News",
-      "category": "앱·디자인",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "title_ko": "[Tell HN] 캐나다는 개인 정보를 파괴하는 법안 C-22를 통과시켰고, 기업들은 떠나고 있습니다.",
-      "summary_ko": "캐나다 시민자유협회(Canadian Civil Liberties Association)에 따르면, 이 법안은 정부가 사법 승인 없이 모든 디지털 서비스(메시징 앱, 스마트 홈 기기, 노트북, 휴대전화 등)에 감시 도구를 제품에 내장하도록 명령할 수 있도록 하며 기업은 모든 개인의 위치…",
-      "summary_original": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their pro…",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "published": "2026-12-16T23:44:46Z",
-      "metric": {
-        "points": 2435,
-        "comments": 1017,
-        "discussion": "https://news.ycombinator.com/item?id=50927980"
-      },
-      "heat": 75.0,
-      "metric_label": "HN 2435점 · 댓글 1017",
-      "rank": 22
-    },
-    {
-      "source": "producthunt",
-      "source_label": "Product Hunt",
-      "category": "앱·디자인",
-      "title": "Hermes Mobile",
-      "title_ko": "Hermes Mobile",
-      "summary_ko": "iOS 및 Android용 공식 Hermes Agent 앱",
-      "summary_original": "The official Hermes Agent app for iOS and Android",
-      "url": "https://www.producthunt.com/products/hermes-4",
-      "published": "2026-12-16T18:43:15-08:00",
-      "metric": {
-        "points": null,
-        "comments": null
-      },
-      "heat": 86,
-      "metric_label": "Product Hunt 신규 출시",
-      "rank": 23
-    },
-    {
-      "source": "github",
-      "source_label": "GitHub Trending",
-      "category": "트렌드",
-      "title": "danieldaeschle/rusty-teams",
-      "title_ko": "danieldaeschle/rusty-teams",
-      "summary_ko": "빠른 기본 Microsoft Teams 채팅 클라이언트입니다.",
-      "summary_original": "A fast, native Microsoft Teams chat client.",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "published": "2026-12-18",
-      "metric": {
-        "points": 670,
-        "stars": 3072,
-        "language": "Rust"
-      },
-      "heat": 83,
-      "metric_label": "오늘 +670★ · 누적 3,072★ · Rust",
-      "rank": 24
-    },
-    {
-      "source": "geeknews",
-      "source_label": "GeekNews",
-      "category": "트렌드",
-      "title": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
-      "title_ko": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
-      "summary_ko": "Fish Audio가 통화 음성을 직접 듣고 답변하거나 외부 도구를 호출하는 Realtime1-Mini의 핵심 모델 2종과 가중치를 공개",
-      "summary_original": "Fish Audio가 통화 음성을 직접 듣고 답변하거나 외부 도구를 호출하는 Realtime1-Mini의 핵심 모델 2종과 가중치를 공개",
-      "url": "https://news.hada.io/topic?id=39195",
-      "published": "2026-12-18T09:20:03+09:00",
-      "metric": {
-        "points": null,
-        "comments": null
-      },
-      "heat": 95,
-      "metric_label": "GeekNews 인기글",
-      "rank": 25
+      "rank": 11
     },
     {
       "source": "hackernews",
@@ -477,24 +217,284 @@
       "url": "https://xkcd.com/3338/",
       "published": "2026-12-16T18:53:47Z",
       "metric": {
-        "points": 1870,
-        "comments": 380,
+        "points": 3242,
+        "comments": 672,
         "discussion": "https://news.ycombinator.com/item?id=50924121"
       },
       "heat": 75.0,
-      "metric_label": "HN 1870점 · 댓글 380",
+      "metric_label": "HN 3242점 · 댓글 672",
+      "rank": 12
+    },
+    {
+      "source": "producthunt",
+      "source_label": "Product Hunt",
+      "category": "AI",
+      "title": "Hintora",
+      "title_ko": "Hintora",
+      "summary_ko": "화면을 볼 수 있는 AI와 페이스타임으로 대화하세요",
+      "summary_original": "Talk on facetime with an AI that can see your screen",
+      "url": "https://www.producthunt.com/products/hintora",
+      "published": "2026-12-02T21:42:35-08:00",
+      "metric": {
+        "points": null,
+        "comments": null
+      },
+      "heat": 88,
+      "metric_label": "Product Hunt 신규 출시",
+      "rank": 13
+    },
+    {
+      "source": "github",
+      "source_label": "GitHub Trending",
+      "category": "AI",
+      "title": "openai/plugins",
+      "title_ko": "openai/plugins",
+      "summary_ko": "OpenAI 플러그인",
+      "summary_original": "OpenAI Plugins",
+      "url": "https://github.com/openai/plugins",
+      "published": "2026-12-19",
+      "metric": {
+        "points": 1136,
+        "stars": 12018,
+        "language": "JavaScript"
+      },
+      "heat": 89,
+      "metric_label": "오늘 +1,136★ · 누적 12,018★ · JavaScript",
+      "rank": 14
+    },
+    {
+      "source": "showhn",
+      "source_label": "Show HN",
+      "category": "트렌드",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "title_ko": "[Show HN] Kitten Red – zlib -9에 가까운 압축률, LZ4와 유사한 디코드 속도",
+      "summary_ko": "",
+      "summary_original": "",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "published": "2026-12-17T22:46:15Z",
+      "metric": {
+        "points": 77,
+        "comments": 32,
+        "discussion": "https://news.ycombinator.com/item?id=50944081"
+      },
+      "heat": 79,
+      "metric_label": "Show HN · 77점 · 댓글 32",
+      "rank": 15
+    },
+    {
+      "source": "geeknews",
+      "source_label": "GeekNews",
+      "category": "AI",
+      "title": "하루 100만 개가 넘는 샌드박스를 실행하는 Microsoft AI에이전트 플랫폼의 내부 구조",
+      "title_ko": "하루 100만 개가 넘는 샌드박스를 실행하는 Microsoft AI에이전트 플랫폼의 내부 구조",
+      "summary_ko": "Microsoft는 AI에이전트를 위해 하루 100만 개가 넘는 샌드박스를 실행하며, Agent 365로에이전트 5,000만 개 이상을 관리함",
+      "summary_original": "Microsoft는 AI에이전트를 위해 하루 100만 개가 넘는 샌드박스를 실행하며, Agent 365로에이전트 5,000만 개 이상을 관리함",
+      "url": "https://news.hada.io/topic?id=39270",
+      "published": "2026-12-19T09:50:03+09:00",
+      "metric": {
+        "points": null,
+        "comments": null
+      },
+      "heat": 97,
+      "metric_label": "GeekNews 인기글",
+      "rank": 16
+    },
+    {
+      "source": "hackernews",
+      "source_label": "Hacker News",
+      "category": "앱·디자인",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "title_ko": "[Tell HN] 캐나다는 개인 정보를 파괴하는 법안 C-22를 통과시켰고, 기업들은 떠나고 있습니다.",
+      "summary_ko": "캐나다 시민자유협회(Canadian Civil Liberties Association)에 따르면, 이 법안은 정부가 사법 승인 없이 모든 디지털 서비스(메시징 앱, 스마트 홈 기기, 노트북, 휴대전화 등)에 감시 도구를 제품에 내장하도록 명령할 수 있도록 하며 기업은 모든 개인의 위치…",
+      "summary_original": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their pro…",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "published": "2026-12-16T23:44:46Z",
+      "metric": {
+        "points": 2491,
+        "comments": 1076,
+        "discussion": "https://news.ycombinator.com/item?id=50927980"
+      },
+      "heat": 75.0,
+      "metric_label": "HN 2491점 · 댓글 1076",
+      "rank": 17
+    },
+    {
+      "source": "producthunt",
+      "source_label": "Product Hunt",
+      "category": "AI",
+      "title": "Swytchcode Agent Policies",
+      "title_ko": "Swytchcode Agent Policies",
+      "summary_ko": "AI 에이전트가 API에 액세스하고 실행하는 방법 제어",
+      "summary_original": "Control how AI agents access and execute APIs",
+      "url": "https://www.producthunt.com/products/swytchcode",
+      "published": "2026-12-05T07:35:12-08:00",
+      "metric": {
+        "points": null,
+        "comments": null
+      },
+      "heat": 87,
+      "metric_label": "Product Hunt 신규 출시",
+      "rank": 18
+    },
+    {
+      "source": "github",
+      "source_label": "GitHub Trending",
+      "category": "트렌드",
+      "title": "php/php-src",
+      "title_ko": "php/php-src",
+      "summary_ko": "PHP 인터프리터",
+      "summary_original": "The PHP Interpreter",
+      "url": "https://github.com/php/php-src",
+      "published": "2026-12-19",
+      "metric": {
+        "points": 24,
+        "stars": 41988,
+        "language": "C"
+      },
+      "heat": 86,
+      "metric_label": "오늘 +24★ · 누적 41,988★ · C",
+      "rank": 19
+    },
+    {
+      "source": "showhn",
+      "source_label": "Show HN",
+      "category": "트렌드",
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "title_ko": "[Show HN] Apple IIe ROM의 99% 호환 MIT 라이센스 클린룸 구현",
+      "summary_ko": "",
+      "summary_original": "",
+      "url": "https://openii.gs/",
+      "published": "2026-12-17T14:31:16Z",
+      "metric": {
+        "points": 63,
+        "comments": 19,
+        "discussion": "https://news.ycombinator.com/item?id=50936289"
+      },
+      "heat": 76,
+      "metric_label": "Show HN · 63점 · 댓글 19",
+      "rank": 20
+    },
+    {
+      "source": "geeknews",
+      "source_label": "GeekNews",
+      "category": "트렌드",
+      "title": "Luigi Mangione, 징역 35년 선고받아",
+      "title_ko": "Luigi Mangione, 징역 35년 선고받아",
+      "summary_ko": "미국 연방법원이 UnitedHealthcare CEO Brian Thompson을 총으로 살해한 Luigi Mangione에게 살해 목적의 스토킹 혐의 2건 으로 징역 35년 5개월을 선고함",
+      "summary_original": "미국 연방법원이 UnitedHealthcare CEO Brian Thompson을 총으로 살해한 Luigi Mangione에게 살해 목적의 스토킹 혐의 2건 으로 징역 35년 5개월을 선고함",
+      "url": "https://news.hada.io/topic?id=39269",
+      "published": "2026-12-19T09:41:44+09:00",
+      "metric": {
+        "points": null,
+        "comments": null
+      },
+      "heat": 96,
+      "metric_label": "GeekNews 인기글",
+      "rank": 21
+    },
+    {
+      "source": "hackernews",
+      "source_label": "Hacker News",
+      "category": "트렌드",
+      "title": "Own Your Phone",
+      "title_ko": "Own Your Phone",
+      "summary_ko": "",
+      "summary_original": "",
+      "url": "https://www.ownyourphone.org/",
+      "published": "2026-12-16T19:58:25Z",
+      "metric": {
+        "points": 1955,
+        "comments": 542,
+        "discussion": "https://news.ycombinator.com/item?id=50925154"
+      },
+      "heat": 75.0,
+      "metric_label": "HN 1955점 · 댓글 542",
+      "rank": 22
+    },
+    {
+      "source": "producthunt",
+      "source_label": "Product Hunt",
+      "category": "AI",
+      "title": "Wandeo",
+      "title_ko": "Wandeo",
+      "summary_ko": "제품 비디오를 위한 엔드투엔드 AI 디렉터",
+      "summary_original": "Your end-to-end AI director for product videos",
+      "url": "https://www.producthunt.com/products/wandeo",
+      "published": "2026-12-14T18:46:41-08:00",
+      "metric": {
+        "points": null,
+        "comments": null
+      },
+      "heat": 86,
+      "metric_label": "Product Hunt 신규 출시",
+      "rank": 23
+    },
+    {
+      "source": "github",
+      "source_label": "GitHub Trending",
+      "category": "AI",
+      "title": "google-gemini/gemini-skills",
+      "title_ko": "google-gemini/gemini-skills",
+      "summary_ko": "Gemini API, SDK 및 모델/에이전트 상호 작용 기술",
+      "summary_original": "Skills for the Gemini API, SDK and model/agent interactions",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "published": "2026-12-19",
+      "metric": {
+        "points": 718,
+        "stars": 6592,
+        "language": "Python"
+      },
+      "heat": 83,
+      "metric_label": "오늘 +718★ · 누적 6,592★ · Python",
+      "rank": 24
+    },
+    {
+      "source": "geeknews",
+      "source_label": "GeekNews",
+      "category": "AI",
+      "title": "Kandinsky ImageSR 2.0 - 이미지 화질을 개선하고 최대 4배까지 확대하는 AI 모델",
+      "title_ko": "Kandinsky ImageSR 2.0 - 이미지 화질을 개선하고 최대 4배까지 확대하는 AI 모델",
+      "summary_ko": "저해상도 이미지의 디테일을 복원하고 해상도를 높이는 오픈소스 이미지 초해상도(Super-Resolution) 모델",
+      "summary_original": "저해상도 이미지의 디테일을 복원하고 해상도를 높이는 오픈소스 이미지 초해상도(Super-Resolution) 모델",
+      "url": "https://news.hada.io/topic?id=39268",
+      "published": "2026-12-19T09:40:02+09:00",
+      "metric": {
+        "points": null,
+        "comments": null
+      },
+      "heat": 95,
+      "metric_label": "GeekNews 인기글",
+      "rank": 25
+    },
+    {
+      "source": "hackernews",
+      "source_label": "Hacker News",
+      "category": "AI",
+      "title": "I don't want your Claude output",
+      "title_ko": "나는 클로드의 결과를 원하지 않는다",
+      "summary_ko": "맙소사, 클로드가 생성한 텍스트의 벽으로 나를 공격하는 수많은 사람들이 나를 산 채로 묻어버리고 있습니다. 아니요, 한두 문장을 연결하여 프롬프트로 보낼 수 있었다고 해서 어떤 일에든 전문가이거나 유용하지는 않습니다. 나는 네가 화장실에 있는 네 똥을 자랑스럽게 가리키는 두 살짜리 아…",
+      "summary_original": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not m…",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "published": "2026-12-16T23:28:40Z",
+      "metric": {
+        "points": 1889,
+        "comments": 835,
+        "discussion": "https://news.ycombinator.com/item?id=50927814"
+      },
+      "heat": 75.0,
+      "metric_label": "HN 1889점 · 댓글 835",
       "rank": 26
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
       "category": "AI",
-      "title": "Clueso AI",
-      "title_ko": "Clueso AI",
-      "summary_ko": "채팅으로 영상 편집하기",
-      "summary_original": "Edit any video by chatting",
-      "url": "https://www.producthunt.com/products/clueso",
-      "published": "2026-12-16T06:23:43-08:00",
+      "title": "Copostr",
+      "title_ko": "Copostr",
+      "summary_ko": "한 번의 AI 인터뷰로 수많은 콘텐츠를 예약하세요",
+      "summary_original": "Get a ton of content scheduled, from one AI interview",
+      "url": "https://www.producthunt.com/products/copostr",
+      "published": "2026-11-16T11:38:58-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -506,32 +506,32 @@
     {
       "source": "github",
       "source_label": "GitHub Trending",
-      "category": "개발도구",
-      "title": "gofiber/fiber",
-      "title_ko": "gofiber/fiber",
-      "summary_ko": "⚡️ Go로 작성된 Express에서 영감을 받은 웹 프레임워크",
-      "summary_original": "⚡️ Express inspired web framework written in Go",
-      "url": "https://github.com/gofiber/fiber",
-      "published": "2026-12-18",
+      "category": "트렌드",
+      "title": "commaai/openpilot",
+      "title_ko": "commaai/openpilot",
+      "summary_ko": "오픈파일럿(openpilot)은 로봇공학을 위한 운영체제이다. 현재 300대 이상의 지원 차량에서 운전자 지원 시스템을 업그레이드하고 있습니다.",
+      "summary_original": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "url": "https://github.com/commaai/openpilot",
+      "published": "2026-12-19",
       "metric": {
-        "points": 385,
-        "stars": 40984,
-        "language": "Go"
+        "points": 719,
+        "stars": 65848,
+        "language": "Python"
       },
       "heat": 80,
-      "metric_label": "오늘 +385★ · 누적 40,984★ · Go",
+      "metric_label": "오늘 +719★ · 누적 65,848★ · Python",
       "rank": 28
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "트렌드",
-      "title": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
-      "title_ko": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
-      "summary_ko": "1Password 브라우저 확장 프로그램에서 사용자가 자동 완성 메뉴를 클릭하지 않아도 웹페이지가 저장된 개인정보를 알아낼 수 있는 취약점을 발견",
-      "summary_original": "1Password 브라우저 확장 프로그램에서 사용자가 자동 완성 메뉴를 클릭하지 않아도 웹페이지가 저장된 개인정보를 알아낼 수 있는 취약점을 발견",
-      "url": "https://news.hada.io/topic?id=39194",
-      "published": "2026-12-18T08:32:35+09:00",
+      "title": "Muse Glimmer 1.5 - Mac이나 소비자용 GPU 한 장으로 실행하는 Meta의 30B 멀티모달 모델",
+      "title_ko": "Muse Glimmer 1.5 - Mac이나 소비자용 GPU 한 장으로 실행하는 Meta의 30B 멀티모달 모델",
+      "summary_ko": "Meta가 코딩과에이전트 작업에 특화한 300억 파라미터 멀티모달 모델 Muse Glimmer 1.5의 가중치를 Apache 2.0 라이선스로 공개함",
+      "summary_original": "Meta가 코딩과에이전트 작업에 특화한 300억 파라미터 멀티모달 모델 Muse Glimmer 1.5의 가중치를 Apache 2.0 라이선스로 공개함",
+      "url": "https://news.hada.io/topic?id=39267",
+      "published": "2026-12-19T09:38:44+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -544,12 +544,12 @@
       "source": "producthunt",
       "source_label": "Product Hunt",
       "category": "AI",
-      "title": "Aina Ring",
-      "title_ko": "Aina Ring",
-      "summary_ko": "당신에게 필요한 것이 무엇인지 아는 AI 링. 앱, 에이전트, Mac을 제어하세요.",
-      "summary_original": "AI ring that knows what you need. Control apps, agents, Mac.",
-      "url": "https://www.producthunt.com/products/dune-4",
-      "published": "2026-12-15T23:36:15-08:00",
+      "title": "OpenQodex",
+      "title_ko": "OpenQodex",
+      "summary_ko": "자체 AI 구독을 통한 오픈 소스 AI 코드 검토",
+      "summary_original": "Open source AI code review with your own AI subscription",
+      "url": "https://www.producthunt.com/products/openqodex",
+      "published": "2026-12-16T23:37:07-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -561,32 +561,32 @@
     {
       "source": "github",
       "source_label": "GitHub Trending",
-      "category": "트렌드",
-      "title": "commaai/openpilot",
-      "title_ko": "commaai/openpilot",
-      "summary_ko": "오픈파일럿(openpilot)은 로봇공학을 위한 운영체제이다. 현재 300대 이상의 지원 차량에서 운전자 지원 시스템을 업그레이드하고 있습니다.",
-      "summary_original": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "url": "https://github.com/commaai/openpilot",
-      "published": "2026-12-18",
+      "category": "AI",
+      "title": "shanraisshan/claude-code-best-practice",
+      "title_ko": "shanraisshan/claude-code-best-practice",
+      "summary_ko": "바이브 코딩부터 에이전트 엔지니어링까지 - 연습이 클로드를 완벽하게 만듭니다",
+      "summary_original": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "published": "2026-12-19",
       "metric": {
-        "points": 218,
-        "stars": 65353,
-        "language": "Python"
+        "points": 1184,
+        "stars": 73604,
+        "language": "HTML"
       },
       "heat": 77,
-      "metric_label": "오늘 +218★ · 누적 65,353★ · Python",
+      "metric_label": "오늘 +1,184★ · 누적 73,604★ · HTML",
       "rank": 31
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "트렌드",
-      "title": "Google 데스크톱 검색, 이제 결과 4페이지부터로그인 요구",
-      "title_ko": "Google 데스크톱 검색, 이제 결과 4페이지부터로그인 요구",
-      "summary_ko": "Google이 12월 16일부터 데스크톱에서 검색 결과 4페이지로 넘어갈 때 계정로그인을 요구함",
-      "summary_original": "Google이 12월 16일부터 데스크톱에서 검색 결과 4페이지로 넘어갈 때 계정로그인을 요구함",
-      "url": "https://news.hada.io/topic?id=39193",
-      "published": "2026-12-18T07:38:33+09:00",
+      "title": "Quiet - 마크다운과 화이트보드를 결합한 가볍고 빠른로컬 노트 앱",
+      "title_ko": "Quiet - 마크다운과 화이트보드를 결합한 가볍고 빠른로컬 노트 앱",
+      "summary_ko": "Rust와 GPUI로 구현한 경량·고성능 마크다운 노트 앱 으로, 모든 노트를로컬 파일로 관리하며 글과 그림을 한 문서에서 편집 가능",
+      "summary_original": "Rust와 GPUI로 구현한 경량·고성능 마크다운 노트 앱 으로, 모든 노트를로컬 파일로 관리하며 글과 그림을 한 문서에서 편집 가능",
+      "url": "https://news.hada.io/topic?id=39266",
+      "published": "2026-12-19T09:30:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -598,13 +598,13 @@
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "Vocci",
-      "title_ko": "Vocci",
-      "summary_ko": "Claude 또는 Codex의 대화를 작업으로 전환",
-      "summary_original": "Turn conversations into tasks for Claude or Codex",
-      "url": "https://www.producthunt.com/products/vocci",
-      "published": "2026-12-15T19:22:52-08:00",
+      "category": "트렌드",
+      "title": "Revolte 2.0",
+      "title_ko": "Revolte 2.0",
+      "summary_ko": "상시 가동되는 소프트웨어 공장. 당신은 어떤 배송을 승인합니다.",
+      "summary_original": "Your always-on software factory. You approve what ships.",
+      "url": "https://www.producthunt.com/products/revolte",
+      "published": "2026-12-17T18:10:14-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -617,28 +617,27 @@
       "source": "github",
       "source_label": "GitHub Trending",
       "category": "개발도구",
-      "title": "aquasecurity/trivy",
-      "title_ko": "aquasecurity/trivy",
-      "summary_ko": "컨테이너, Kubernetes, 코드 리포지토리, 클라우드 등에서 취약점, 잘못된 구성, 비밀, SBOM을 찾아보세요.",
-      "summary_original": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "url": "https://github.com/aquasecurity/trivy",
-      "published": "2026-12-18",
+      "title": "obra/superpowers",
+      "title_ko": "obra/superpowers",
+      "summary_ko": "효과적인 에이전트 기술 프레임워크 및 소프트웨어 개발 방법론.",
+      "summary_original": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "published": "2026-12-19",
       "metric": {
-        "points": 369,
-        "stars": 40821,
-        "language": "Go"
+        "points": 712,
+        "stars": 340456,
+        "language": "Shell"
       },
       "heat": 74,
-      "metric_label": "오늘 +369★ · 누적 40,821★ · Go",
+      "metric_label": "오늘 +712★ · 누적 340,456★ · Shell",
       "rank": 34
     }
   ],
   "categories": {
-    "트렌드": 14,
-    "앱·디자인": 3,
-    "AI": 12,
-    "개발도구": 4,
-    "생산성": 1
+    "AI": 20,
+    "트렌드": 12,
+    "앱·디자인": 1,
+    "개발도구": 1
   },
   "sources": [
     {
@@ -673,13 +672,13 @@
     }
   ],
   "translation": {
-    "google": 27,
-    "mymemory": 0,
+    "google": 26,
+    "mymemory": 1,
     "skipped_ko": 0,
     "failed": 0
   },
   "stats": {
     "errors": [],
-    "requests": 39
+    "requests": 40
   }
 }
