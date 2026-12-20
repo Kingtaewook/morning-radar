@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:38:02+09:00",
-  "date_kst": "2026-12-19",
+  "generated_at": "2026-12-20T10:23:51+09:00",
+  "date_kst": "2026-12-20",
   "indices_us": [
     {
       "name": "S&P 500",
@@ -87,7 +87,7 @@
         "broker": "한국투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2356&l=",
         "status": "청약 마감",
-        "d_day": -8,
+        "d_day": -9,
         "progress_day": null
       },
       {
@@ -101,7 +101,7 @@
         "broker": "미래에셋증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2362&l=",
         "status": "청약 마감",
-        "d_day": -5,
+        "d_day": -6,
         "progress_day": null
       },
       {
@@ -115,7 +115,7 @@
         "broker": "삼성증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2341&l=",
         "status": "청약 마감",
-        "d_day": -5,
+        "d_day": -6,
         "progress_day": null
       }
     ],
@@ -131,7 +131,7 @@
         "broker": "BNK투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2365&l=",
         "status": "청약 예정",
-        "d_day": 23,
+        "d_day": 22,
         "progress_day": null
       },
       {
@@ -145,7 +145,7 @@
         "broker": "대신증권,NH투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2366&l=",
         "status": "청약 예정",
-        "d_day": 25,
+        "d_day": 24,
         "progress_day": null
       },
       {
@@ -159,7 +159,7 @@
         "broker": "신한투자증권,대신증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2360&l=",
         "status": "청약 예정",
-        "d_day": 30,
+        "d_day": 29,
         "progress_day": null
       },
       {
@@ -173,7 +173,7 @@
         "broker": "한국투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2361&l=",
         "status": "청약 예정",
-        "d_day": 31,
+        "d_day": 30,
         "progress_day": null
       },
       {
@@ -187,7 +187,7 @@
         "broker": "KB증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2348&l=",
         "status": "청약 예정",
-        "d_day": 33,
+        "d_day": 32,
         "progress_day": null
       },
       {
@@ -201,7 +201,7 @@
         "broker": "NH투자증권,유진투자증권,BNK투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2364&l=",
         "status": "청약 예정",
-        "d_day": 37,
+        "d_day": 36,
         "progress_day": null
       },
       {
@@ -215,7 +215,7 @@
         "broker": "한국투자증권,유안타증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2363&l=",
         "status": "청약 예정",
-        "d_day": 38,
+        "d_day": 37,
         "progress_day": null
       }
     ],
