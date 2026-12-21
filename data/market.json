@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T10:23:51+09:00",
-  "date_kst": "2026-12-20",
+  "generated_at": "2026-12-21T10:31:51+09:00",
+  "date_kst": "2026-12-21",
   "indices_us": [
     {
       "name": "S&P 500",
@@ -43,23 +43,23 @@
     "name": "코스피",
     "short": "KOSPI",
     "symbol": "^KS11",
-    "value": 5150.48,
-    "change": -3.18,
-    "change_pct": -0.06,
-    "direction": "down",
-    "as_of": "2026-12-18T20:15:00+09:00",
-    "market_status": "CLOSE",
+    "value": 5180.64,
+    "change": 30.16,
+    "change_pct": 0.59,
+    "direction": "up",
+    "as_of": "2026-12-21T10:31:53+09:00",
+    "market_status": "OPEN",
     "source": "네이버 금융 (국내지수)"
   },
   "fx": {
     "name": "원/달러",
     "short": "USD/KRW",
     "symbol": "USDKRW",
-    "value": 1345.0,
-    "change": 3.2,
-    "change_pct": 0.24,
-    "direction": "up",
-    "as_of": "2026-12-19T06:48:38+09:00",
+    "value": 1342.7,
+    "change": -2.3,
+    "change_pct": -0.17,
+    "direction": "down",
+    "as_of": "2026-12-21T10:30:55+09:00",
     "market_status": "OPEN",
     "source": "네이버 금융 (하나은행 고시)"
   },
@@ -68,57 +68,14 @@
     "S&P 500 7,301.33 (+1.46%)",
     "나스닥 24,888.18 (+1.92%)",
     "다우 49,574.63 (+1.23%)",
-    "원/달러 1,345.00원 (+0.24%)",
-    "코스피 5,150.48 (-0.06%)"
+    "원/달러 1,342.70원 (-0.17%)",
+    "코스피 5,180.64 (+0.59%)"
   ],
   "ipo": {
-    "week_start": "2026-12-14",
-    "week_end": "2026-12-20",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
     "today_subs": [],
-    "week_subs": [
-      {
-        "name": "데스틴파워",
-        "range_text": "2026.12.11~12.14",
-        "start": "2026-12-11",
-        "end": "2026-12-14",
-        "price_fixed": "6,000",
-        "price_hope": "8,000~11,000",
-        "competition": "41.38:1",
-        "broker": "한국투자증권",
-        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2356&l=",
-        "status": "청약 마감",
-        "d_day": -9,
-        "progress_day": null
-      },
-      {
-        "name": "엠디에스코리아",
-        "range_text": "2026.12.14~12.15",
-        "start": "2026-12-14",
-        "end": "2026-12-15",
-        "price_fixed": "11,500",
-        "price_hope": "9,500~11,500",
-        "competition": "1795.57:1",
-        "broker": "미래에셋증권",
-        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2362&l=",
-        "status": "청약 마감",
-        "d_day": -6,
-        "progress_day": null
-      },
-      {
-        "name": "제논",
-        "range_text": "2026.12.14~12.15",
-        "start": "2026-12-14",
-        "end": "2026-12-15",
-        "price_fixed": "8,000",
-        "price_hope": "9,700~12,200",
-        "competition": "123.88:1",
-        "broker": "삼성증권",
-        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2341&l=",
-        "status": "청약 마감",
-        "d_day": -6,
-        "progress_day": null
-      }
-    ],
+    "week_subs": [],
     "upcoming_subs": [
       {
         "name": "BNK스팩4호",
@@ -131,7 +88,7 @@
         "broker": "BNK투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2365&l=",
         "status": "청약 예정",
-        "d_day": 22,
+        "d_day": 21,
         "progress_day": null
       },
       {
@@ -145,7 +102,7 @@
         "broker": "대신증권,NH투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2366&l=",
         "status": "청약 예정",
-        "d_day": 24,
+        "d_day": 23,
         "progress_day": null
       },
       {
@@ -159,7 +116,7 @@
         "broker": "신한투자증권,대신증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2360&l=",
         "status": "청약 예정",
-        "d_day": 29,
+        "d_day": 28,
         "progress_day": null
       },
       {
@@ -173,7 +130,7 @@
         "broker": "한국투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2361&l=",
         "status": "청약 예정",
-        "d_day": 30,
+        "d_day": 29,
         "progress_day": null
       },
       {
@@ -187,7 +144,7 @@
         "broker": "KB증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2348&l=",
         "status": "청약 예정",
-        "d_day": 32,
+        "d_day": 31,
         "progress_day": null
       },
       {
@@ -201,7 +158,7 @@
         "broker": "NH투자증권,유진투자증권,BNK투자증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2364&l=",
         "status": "청약 예정",
-        "d_day": 36,
+        "d_day": 35,
         "progress_day": null
       },
       {
@@ -215,44 +172,20 @@
         "broker": "한국투자증권,유안타증권",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2363&l=",
         "status": "청약 예정",
-        "d_day": 37,
+        "d_day": 36,
         "progress_day": null
       }
     ],
     "week_listings": [
       {
-        "name": "우리투자스팩1호",
-        "listing_date": "2026-12-14",
-        "listing_text": "2026/12/14",
-        "price": "1,861",
-        "change_pct": "0.05%",
-        "ipo_price": "2,000",
-        "vs_ipo": "-6.95%",
-        "status": "상장",
-        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2354&l="
-      },
-      {
-        "name": "다비오",
-        "listing_date": "2026-12-18",
-        "listing_text": "2026/12/18",
-        "price": "28,000",
-        "change_pct": "0.00%",
-        "ipo_price": "10,000",
-        "vs_ipo": "180%",
-        "status": "상장",
-        "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2358&l="
-      }
-    ],
-    "upcoming_listings": [
-      {
         "name": "인터엑스",
         "listing_date": "2026-12-21",
         "listing_text": "2026/12/21",
         "price": null,
-        "change_pct": null,
+        "change_pct": "0.00%",
         "ipo_price": "8,000",
         "vs_ipo": null,
-        "status": "상장 예정",
+        "status": "상장",
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2353&l="
       },
       {
@@ -289,12 +222,13 @@
         "url": "http://www.38.co.kr/html/fund/index.htm?o=v&no=2341&l="
       }
     ],
+    "upcoming_listings": [],
     "counts": {
       "subs_parsed": 30,
       "listings_parsed": 20,
       "today_subs": 0,
-      "week_subs": 3,
-      "week_listings": 2
+      "week_subs": 0,
+      "week_listings": 4
     }
   },
   "sources": [
