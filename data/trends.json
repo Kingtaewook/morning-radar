@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T12:10:48+09:00",
-  "date_kst": "2027-01-01",
+  "generated_at": "2027-01-02T11:53:44+09:00",
+  "date_kst": "2027-01-02",
   "items": [
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "AI",
-      "title": "사람들은 하루 종일 무슨 일을 할까?",
-      "title_ko": "사람들은 하루 종일 무슨 일을 할까?",
-      "summary_ko": "AI 때문에 모두가 일자리를 잃고 영영 다시 취업할 수 없으리라는 전망은 사람들이 실제로 하는 일과 지능이나 전문 지식만으로는 설명할 수 없는 사람의 역할을 놓치고 있음",
-      "summary_original": "AI 때문에 모두가 일자리를 잃고 영영 다시 취업할 수 없으리라는 전망은 사람들이 실제로 하는 일과 지능이나 전문 지식만으로는 설명할 수 없는 사람의 역할을 놓치고 있음",
-      "url": "https://news.hada.io/topic?id=40117",
-      "published": "2027-01-01T11:32:41+09:00",
+      "title": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+      "title_ko": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+      "summary_ko": "2026년 들어 AI 코딩에이전트는 대체할 수 없는 핵심 업무 인프라로 자리 잡았고 앞으로도 중요성이 더 커질 전망",
+      "summary_original": "2026년 들어 AI 코딩에이전트는 대체할 수 없는 핵심 업무 인프라로 자리 잡았고 앞으로도 중요성이 더 커질 전망",
+      "url": "https://news.hada.io/topic?id=40171",
+      "published": "2027-01-02T10:31:59+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -23,32 +23,32 @@
     {
       "source": "hackernews",
       "source_label": "Hacker News",
-      "category": "앱·디자인",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "title_ko": "ChatGPT Desktop은 교육 및 분석을 끈 상태에서 로컬 코드를 업로드합니다.",
+      "category": "AI",
+      "title": "The frustrations of Show HN in the AI age",
+      "title_ko": "AI 시대 쇼HN의 좌절",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "published": "2026-12-31T15:01:25Z",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "published": "2027-01-01T15:42:20Z",
       "metric": {
-        "points": 1334,
-        "comments": 473,
-        "discussion": "https://news.ycombinator.com/item?id=51133672"
+        "points": 304,
+        "comments": 192,
+        "discussion": "https://news.ycombinator.com/item?id=51147905"
       },
-      "heat": 86.7,
-      "metric_label": "HN 1334점 · 댓글 473",
+      "heat": 125.2,
+      "metric_label": "HN 304점 · 댓글 192",
       "rank": 2
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
       "category": "AI",
-      "title": "0security",
-      "title_ko": "0security",
-      "summary_ko": "보안 허점을 찾아 수정하는 오픈 소스 AI 에이전트",
-      "summary_original": "Open source AI agents that find and fix security holes",
-      "url": "https://www.producthunt.com/products/0security",
-      "published": "2026-12-30T09:01:50-08:00",
+      "title": "Grumbo",
+      "title_ko": "Grumbo",
+      "summary_ko": "에이전트가 끝나면 다시 일하도록 강요하는 고블린",
+      "summary_original": "A goblin that forces you back to work when your agent’s done",
+      "url": "https://www.producthunt.com/products/grumbo",
+      "published": "2026-12-31T09:44:21-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -60,20 +60,20 @@
     {
       "source": "github",
       "source_label": "GitHub Trending",
-      "category": "AI",
-      "title": "0x0funky/agent-sprite-forge",
-      "title_ko": "0x0funky/agent-sprite-forge",
-      "summary_ko": "요청을 2D 게임 아트로 전환하는 에이전트 기술: 캐릭터, 동작, 지도는 물론 전체 게임을 브라우저에서 플레이할 수 있습니다.",
-      "summary_original": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "published": "2027-01-01",
+      "category": "개발도구",
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "title_ko": "physicsdolphin/nv-uefi-unlocker",
+      "summary_ko": "Windows Linux Hackintosh 및 모든 EFI 부팅 가능 시스템(Rust)용 UEFI 사전 드라이버 NVIDIA GPU 잠금 해제 프로그램(SS+rebar+GPC/TPC 등): SEC2 스크러버 -> FWSEC/WPR2 -> 서명된 부팅 프로그램 -> 범용 임의 PLM…",
+      "summary_original": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-…",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "published": "2027-01-02",
       "metric": {
-        "points": 1260,
-        "stars": 16025,
-        "language": "Python"
+        "points": 1564,
+        "stars": 9744,
+        "language": "Rust"
       },
       "heat": 95,
-      "metric_label": "오늘 +1,260★ · 누적 16,025★ · Python",
+      "metric_label": "오늘 +1,564★ · 누적 9,744★ · Rust",
       "rank": 4
     },
     {
@@ -87,24 +87,24 @@
       "url": "https://github.com/sunmodza/picgrep",
       "published": "2026-12-31T07:55:34Z",
       "metric": {
-        "points": 209,
-        "comments": 40,
+        "points": 226,
+        "comments": 43,
         "discussion": "https://news.ycombinator.com/item?id=51129845"
       },
       "heat": 85,
-      "metric_label": "Show HN · 209점 · 댓글 40",
+      "metric_label": "Show HN · 226점 · 댓글 43",
       "rank": 5
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "AI",
-      "title": "Show GN: 등불길 - 목록 대신 지도를 그려 주는 메모 앱",
-      "title_ko": "Show GN: 등불길 - 목록 대신 지도를 그려 주는 메모 앱",
-      "summary_ko": "안녕하세요. 기존 메모앱들과 조금 다른 방식으로 메모를 기록하고 싶어 기록이 쌓이는 지도가 그려지는 형태의 앱을 만들어 봤습니다.로그인 없이 사용가능하며, 데이터는 개인 기기에만 저장됩니다. 사용한 그림을 메트로폴리탄 미술관 공개판화를 사용했습니다. 기존 메모앱이 기능이 너무 많아 복…",
-      "summary_original": "안녕하세요. 기존 메모앱들과 조금 다른 방식으로 메모를 기록하고 싶어 기록이 쌓이는 지도가 그려지는 형태의 앱을 만들어 봤습니다.로그인 없이 사용가능하며, 데이터는 개인 기기에만 저장됩니다. 사용한 그림을 메트로폴리탄 미술관 공개판화를 사용했습니다. 기존 메모앱이 기능이 너무 많아 복잡하고, 셋팅에한 한세월이고, 셋팅하고 나서도 일을 위한 일이 늘어나는 느낌을 받은 경험이 있으시다면 , 사…",
-      "url": "https://news.hada.io/topic?id=40116",
-      "published": "2027-01-01T11:16:45+09:00",
+      "category": "트렌드",
+      "title": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "title_ko": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "summary_ko": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "summary_original": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "url": "https://news.hada.io/topic?id=40169",
+      "published": "2027-01-02T09:31:20+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -117,31 +117,31 @@
       "source": "hackernews",
       "source_label": "Hacker News",
       "category": "앱·디자인",
-      "title": "Ladybird is now available for Windows",
-      "title_ko": "이제 Windows에서 Ladybird를 사용할 수 있습니다.",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "title_ko": "ChatGPT Desktop은 교육 및 분석을 끈 상태에서 로컬 코드를 업로드합니다.",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "published": "2026-12-30T16:50:14Z",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "published": "2026-12-31T15:01:25Z",
       "metric": {
-        "points": 1264,
-        "comments": 594,
-        "discussion": "https://news.ycombinator.com/item?id=51120999"
+        "points": 1483,
+        "comments": 739,
+        "discussion": "https://news.ycombinator.com/item?id=51133672"
       },
-      "heat": 83.2,
-      "metric_label": "HN 1264점 · 댓글 594",
+      "heat": 94.15,
+      "metric_label": "HN 1483점 · 댓글 739",
       "rank": 7
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "Firecrawl People Search",
-      "title_ko": "Firecrawl People Search",
-      "summary_ko": "ChatGPT와 Claude에서 직접 2억 5천만 명 이상의 사람들을 검색하세요",
-      "summary_original": "Search 250M+ people directly in ChatGPT and Claude",
-      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-      "published": "2026-12-29T10:03:33-08:00",
+      "category": "생산성",
+      "title": "Sturdy",
+      "title_ko": "Sturdy",
+      "summary_ko": "프로덕션에서 충돌이 발생하지 않는 워크플로 자동화",
+      "summary_original": "Workflow automation that doesn't crash in production",
+      "url": "https://www.producthunt.com/products/sturdy-2",
+      "published": "2026-12-29T07:30:03-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -156,48 +156,48 @@
       "category": "AI",
       "title": "mattpocock/skills",
       "title_ko": "mattpocock/skills",
-      "summary_ko": "",
+      "summary_ko": "실제 엔지니어를 위한 기술. 내 .agents 디렉토리에서 바로.",
       "summary_original": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
-      "published": "2027-01-01",
+      "published": "2027-01-02",
       "metric": {
-        "points": 1489,
-        "stars": 363675,
+        "points": 1051,
+        "stars": 364956,
         "language": "Shell"
       },
       "heat": 92,
-      "metric_label": "오늘 +1,489★ · 누적 363,675★ · Shell",
+      "metric_label": "오늘 +1,051★ · 누적 364,956★ · Shell",
       "rank": 9
     },
     {
       "source": "showhn",
       "source_label": "Show HN",
-      "category": "앱·디자인",
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "title_ko": "[Show HN] 엄격 – Tailscale이 제공하는 P2P Mac 화면 공유",
+      "category": "트렌드",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "title_ko": "[Show HN] OoOpsie - 순서가 잘못된 파이프라인 시뮬레이터 및 대화형 탐색기",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "published": "2026-12-30T19:16:35Z",
+      "url": "https://ooopsie.dev/",
+      "published": "2027-01-01T13:29:19Z",
       "metric": {
-        "points": 76,
-        "comments": 33,
-        "discussion": "https://news.ycombinator.com/item?id=51122864"
+        "points": 175,
+        "comments": 99,
+        "discussion": "https://news.ycombinator.com/item?id=51146566"
       },
       "heat": 82,
-      "metric_label": "Show HN · 76점 · 댓글 33",
+      "metric_label": "Show HN · 175점 · 댓글 99",
       "rank": 10
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "AI",
-      "title": "게리 마커스의 2027년 AI 전망 9가지 - AGI는 아직, 수학은 생물학보다 앞서갈 것",
-      "title_ko": "게리 마커스의 2027년 AI 전망 9가지 - AGI는 아직, 수학은 생물학보다 앞서갈 것",
-      "summary_ko": "뉴욕대 명예교수 게리 마커스, 2027년에도 범용인공지능(AGI)은 등장하지 않을 것 . 코딩에서 전문가를 앞서는 AI도 처음 보는 영화의 반전을 이해하거나 웃을 대목을 알아채는 데는 여전히 어려움을 겪음",
-      "summary_original": "뉴욕대 명예교수 게리 마커스, 2027년에도 범용인공지능(AGI)은 등장하지 않을 것 . 코딩에서 전문가를 앞서는 AI도 처음 보는 영화의 반전을 이해하거나 웃을 대목을 알아채는 데는 여전히 어려움을 겪음",
-      "url": "https://news.hada.io/topic?id=40115",
-      "published": "2027-01-01T11:00:03+09:00",
+      "category": "트렌드",
+      "title": "Lynxtron - Electron의 API와 Lynx를 결합한 데스크톱 앱 프레임워크",
+      "title_ko": "Lynxtron - Electron의 API와 Lynx를 결합한 데스크톱 앱 프레임워크",
+      "summary_ko": "앱마다 Chromium을 함께 배포하는 대신 Lynx로 화면을 그리고 Node.js로 데스크톱 기능을 구현 하는 오픈소스 프레임워크",
+      "summary_original": "앱마다 Chromium을 함께 배포하는 대신 Lynx로 화면을 그리고 Node.js로 데스크톱 기능을 구현 하는 오픈소스 프레임워크",
+      "url": "https://news.hada.io/topic?id=40168",
+      "published": "2027-01-02T09:30:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -209,32 +209,32 @@
     {
       "source": "hackernews",
       "source_label": "Hacker News",
-      "category": "AI",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "title_ko": "LLM 작동 방식, 직관적이고 시각적인 가이드",
+      "category": "앱·디자인",
+      "title": "Ladybird is now available for Windows",
+      "title_ko": "이제 Windows에서 Ladybird를 사용할 수 있습니다.",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "published": "2026-12-30T16:38:29Z",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "published": "2026-12-30T16:50:14Z",
       "metric": {
-        "points": 1128,
-        "comments": 240,
-        "discussion": "https://news.ycombinator.com/item?id=51120884"
+        "points": 1277,
+        "comments": 604,
+        "discussion": "https://news.ycombinator.com/item?id=51120999"
       },
-      "heat": 76.4,
-      "metric_label": "HN 1128점 · 댓글 240",
+      "heat": 83.85,
+      "metric_label": "HN 1277점 · 댓글 604",
       "rank": 12
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "트렌드",
-      "title": "Murror: Practice Care",
-      "title_ko": "Murror: Practice Care",
-      "summary_ko": "보살핌을 연습하고 그것이 다시 돌아오는 것을 느껴보세요",
-      "summary_original": "Practice giving care, and feel it come back",
-      "url": "https://www.producthunt.com/products/murror",
-      "published": "2026-02-25T23:18:32-08:00",
+      "category": "AI",
+      "title": "Skope",
+      "title_ko": "Skope",
+      "summary_ko": "AI 에이전트에 디자인 취향을 더해보세요",
+      "summary_original": "Give your AI agent taste in design",
+      "url": "https://www.producthunt.com/products/skope-4",
+      "published": "2026-12-31T00:56:40-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -247,50 +247,50 @@
       "source": "github",
       "source_label": "GitHub Trending",
       "category": "AI",
-      "title": "KeygraphHQ/shannon",
-      "title_ko": "KeygraphHQ/shannon",
-      "summary_ko": "Shannon은 웹 애플리케이션 및 API를 위한 AI 침투 테스터입니다. 소스 코드를 분석하고, 공격 벡터를 식별하고, 실제 익스플로잇을 실행하여 취약점이 프로덕션에 도달하기 전에 이를 입증합니다.",
-      "summary_original": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "published": "2027-01-01",
+      "title": "firecrawl/firecrawl",
+      "title_ko": "firecrawl/firecrawl",
+      "summary_ko": "Firecrawl은 에이전트를 더욱 스마트하게 만드는 지식 인프라입니다. 이는 귀하의 에이전트를 웹과 다른 모든 라이브러리인 알렉산드리아에 연결합니다.",
+      "summary_original": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "published": "2027-01-02",
       "metric": {
-        "points": 207,
-        "stars": 56038,
+        "points": 909,
+        "stars": 228428,
         "language": "TypeScript"
       },
       "heat": 89,
-      "metric_label": "오늘 +207★ · 누적 56,038★ · TypeScript",
+      "metric_label": "오늘 +909★ · 누적 228,428★ · TypeScript",
       "rank": 14
     },
     {
       "source": "showhn",
       "source_label": "Show HN",
       "category": "트렌드",
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "title_ko": "[Show HN] Raxis – PyTorch의 작동 방식을 이해하기 위해 PyTorch의 코어를 다시 구축했습니다.",
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "title_ko": "[Show HN] Big Wide – RSS를 기반으로 구축된 소셜 네트워크",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://github.com/pgmesa/raxis",
-      "published": "2026-12-30T14:05:21Z",
+      "url": "https://bigwide.net/",
+      "published": "2026-12-31T16:57:51Z",
       "metric": {
-        "points": 49,
-        "comments": 2,
-        "discussion": "https://news.ycombinator.com/item?id=51119028"
+        "points": 124,
+        "comments": 39,
+        "discussion": "https://news.ycombinator.com/item?id=51135410"
       },
       "heat": 79,
-      "metric_label": "Show HN · 49점 · 댓글 2",
+      "metric_label": "Show HN · 124점 · 댓글 39",
       "rank": 15
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "트렌드",
-      "title": "Tattle HN: Opus 5.5가 갑자기 라이선스를 깐깐하게 따지기 시작함",
-      "title_ko": "Tattle HN: Opus 5.5가 갑자기 라이선스를 깐깐하게 따지기 시작함",
-      "summary_ko": "Kiro에서 opus-5.6 이 아닌 opus-5.5를 쓰고 있는데, 갑자기 라이선스를 엄격하게 확인하고 위반 소지가 있는 작업은 모두 거부함",
-      "summary_original": "Kiro에서 opus-5.6 이 아닌 opus-5.5를 쓰고 있는데, 갑자기 라이선스를 엄격하게 확인하고 위반 소지가 있는 작업은 모두 거부함",
-      "url": "https://news.hada.io/topic?id=40114",
-      "published": "2027-01-01T10:31:27+09:00",
+      "title": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+      "title_ko": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+      "summary_ko": "NVIDIA가 공개한 40억 파라미터 언어 모델로, 하나의 모델에서 요청마다 연산량과 정확도의 균형을 조절 가능",
+      "summary_original": "NVIDIA가 공개한 40억 파라미터 언어 모델로, 하나의 모델에서 요청마다 연산량과 정확도의 균형을 조절 가능",
+      "url": "https://news.hada.io/topic?id=40167",
+      "published": "2027-01-02T09:20:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -302,32 +302,32 @@
     {
       "source": "hackernews",
       "source_label": "Hacker News",
-      "category": "트렌드",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "title_ko": "테스트 환경에서 무단 유출",
+      "category": "AI",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "title_ko": "LLM 작동 방식, 직관적이고 시각적인 가이드",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "published": "2026-12-29T14:16:35Z",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "published": "2026-12-30T16:38:29Z",
       "metric": {
-        "points": 1779,
-        "comments": 881,
-        "discussion": "https://news.ycombinator.com/item?id=51104011"
+        "points": 1149,
+        "comments": 248,
+        "discussion": "https://news.ycombinator.com/item?id=51120884"
       },
-      "heat": 75.0,
-      "metric_label": "HN 1779점 · 댓글 881",
+      "heat": 77.45,
+      "metric_label": "HN 1149점 · 댓글 248",
       "rank": 17
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "트렌드",
-      "title": "Notion Custom Blocks",
-      "title_ko": "Notion Custom Blocks",
-      "summary_ko": "설명을 통해 Notion 내에서 자신만의 도구를 구축하세요.",
-      "summary_original": "Build your own tools inside Notion by describing them",
-      "url": "https://www.producthunt.com/products/notion",
-      "published": "2026-12-26T07:50:13-08:00",
+      "category": "AI",
+      "title": "Metal",
+      "title_ko": "Metal",
+      "summary_ko": "Mac에서 코딩 에이전트를 병렬로 실행",
+      "summary_original": "Run coding agents in parallel on your Mac",
+      "url": "https://www.producthunt.com/products/metal-3",
+      "published": "2026-12-29T12:27:57-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -339,51 +339,51 @@
     {
       "source": "github",
       "source_label": "GitHub Trending",
-      "category": "생산성",
-      "title": "opendatalab/MinerU",
-      "title_ko": "opendatalab/MinerU",
-      "summary_ko": "PDF 및 Office 문서와 같은 복잡한 문서를 Agentic 워크플로를 위한 LLM 지원 마크다운/JSON으로 변환합니다.",
-      "summary_original": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "url": "https://github.com/opendatalab/MinerU",
-      "published": "2027-01-01",
+      "category": "앱·디자인",
+      "title": "t8y2/motty",
+      "title_ko": "t8y2/motty",
+      "summary_ko": "하나의 기본 창에 SSH, SFTP, 포트 전달, VNC/RDP, AI 보조자 및 MCP가 있습니다. 웹뷰가 아닌 Viva의 데스크톱 앱으로 이동하세요. Docker를 통해 브라우저에서도 실행됩니다.",
+      "summary_original": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "url": "https://github.com/t8y2/motty",
+      "published": "2027-01-02",
       "metric": {
-        "points": 968,
-        "stars": 90650,
-        "language": "Python"
+        "points": 124,
+        "stars": 6977,
+        "language": "Go"
       },
       "heat": 86,
-      "metric_label": "오늘 +968★ · 누적 90,650★ · Python",
+      "metric_label": "오늘 +124★ · 누적 6,977★ · Go",
       "rank": 19
     },
     {
       "source": "showhn",
       "source_label": "Show HN",
-      "category": "트렌드",
-      "title": "Show HN: Immortal Rex Chess",
-      "title_ko": "[Show HN] Immortal Rex Chess",
+      "category": "생산성",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "title_ko": "[Show HN] 스크롤할 필요 없이 벽걸이 달력처럼 한 화면에서 12개월 전체를 계획하세요.",
       "summary_ko": "",
       "summary_original": "",
-      "url": "https://trexgamestudio.com/games/immortal-rex-chess",
-      "published": "2026-12-30T07:42:03Z",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "published": "2027-01-01T10:46:35Z",
       "metric": {
-        "points": 38,
-        "comments": 8,
-        "discussion": "https://news.ycombinator.com/item?id=51115721"
+        "points": 110,
+        "comments": 31,
+        "discussion": "https://news.ycombinator.com/item?id=51145206"
       },
       "heat": 76,
-      "metric_label": "Show HN · 38점 · 댓글 8",
+      "metric_label": "Show HN · 110점 · 댓글 31",
       "rank": 20
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
       "category": "트렌드",
-      "title": "AI가 일을 자동화한 뒤, 사람은 무슨 일을 할까? - Every가 모은 102인의 전망",
-      "title_ko": "AI가 일을 자동화한 뒤, 사람은 무슨 일을 할까? - Every가 모은 102인의 전망",
-      "summary_ko": "기술 미디어 Every가 창업자와 개발자, 연구자, 작가 등 102명에게 2027년을 앞두고 물었음. AI가 일을 자동화하고 나면 사람은 무슨 일을 하게 될까?",
-      "summary_original": "기술 미디어 Every가 창업자와 개발자, 연구자, 작가 등 102명에게 2027년을 앞두고 물었음. AI가 일을 자동화하고 나면 사람은 무슨 일을 하게 될까?",
-      "url": "https://news.hada.io/topic?id=40113",
-      "published": "2027-01-01T10:30:03+09:00",
+      "title": "100만 원짜리 영수증 사진기를 3만 원짜리 중고 프린터로 만들기",
+      "title_ko": "100만 원짜리 영수증 사진기를 3만 원짜리 중고 프린터로 만들기",
+      "summary_ko": "동아리 부스나 모임에서 쓸 영수증 사진기가 100만 원이나 하길래, 당근에서 3만 원에 구입한 엡손 감열식 영수증 프린터로 직접 제작한과정",
+      "summary_original": "동아리 부스나 모임에서 쓸 영수증 사진기가 100만 원이나 하길래, 당근에서 3만 원에 구입한 엡손 감열식 영수증 프린터로 직접 제작한과정",
+      "url": "https://news.hada.io/topic?id=40166",
+      "published": "2027-01-02T09:10:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -391,80 +391,6 @@
       "heat": 96,
       "metric_label": "GeekNews 인기글",
       "rank": 21
-    },
-    {
-      "source": "hackernews",
-      "source_label": "Hacker News",
-      "category": "트렌드",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "title_ko": "비밀번호 없이 루트 권한을 부여하는 26년 된 glibc 버그",
-      "summary_ko": "",
-      "summary_original": "",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "published": "2026-12-29T20:01:30Z",
-      "metric": {
-        "points": 1430,
-        "comments": 651,
-        "discussion": "https://news.ycombinator.com/item?id=51109070"
-      },
-      "heat": 71.5,
-      "metric_label": "HN 1430점 · 댓글 651",
-      "rank": 22
-    },
-    {
-      "source": "producthunt",
-      "source_label": "Product Hunt",
-      "category": "AI",
-      "title": "Unsloth Creative Studio",
-      "title_ko": "Unsloth Creative Studio",
-      "summary_ko": "로컬 AI로 이미지, 비디오, 오디오 생성",
-      "summary_original": "Create images, video and audio with local AI",
-      "url": "https://www.producthunt.com/products/unsloth",
-      "published": "2026-12-30T20:02:02-08:00",
-      "metric": {
-        "points": null,
-        "comments": null
-      },
-      "heat": 86,
-      "metric_label": "Product Hunt 신규 출시",
-      "rank": 23
-    },
-    {
-      "source": "github",
-      "source_label": "GitHub Trending",
-      "category": "트렌드",
-      "title": "soxoj/maigret",
-      "title_ko": "soxoj/maigret",
-      "summary_ko": "🕵️‍♂️ 30,000개 웹사이트에서 사용자 이름으로 개인에 대한 서류 수집",
-      "summary_original": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "url": "https://github.com/soxoj/maigret",
-      "published": "2027-01-01",
-      "metric": {
-        "points": 152,
-        "stars": 43010,
-        "language": "Python"
-      },
-      "heat": 83,
-      "metric_label": "오늘 +152★ · 누적 43,010★ · Python",
-      "rank": 24
-    },
-    {
-      "source": "geeknews",
-      "source_label": "GeekNews",
-      "category": "AI",
-      "title": "샘 올트먼의 2027년 전망 - 한 팀이 몇 년 걸릴 일을 주말에 해내는 시대",
-      "title_ko": "샘 올트먼의 2027년 전망 - 한 팀이 몇 년 걸릴 일을 주말에 해내는 시대",
-      "summary_ko": "OpenAI CEO 샘 올트먼, 2027년이면 한 팀이 몇 년씩 매달려야 했던 아이디어를 혼자 AI와 함께 구현할 수 있을 것 . 복잡한 설계나 새로운과학적 발견이 필요해도 마찬가지임",
-      "summary_original": "OpenAI CEO 샘 올트먼, 2027년이면 한 팀이 몇 년씩 매달려야 했던 아이디어를 혼자 AI와 함께 구현할 수 있을 것 . 복잡한 설계나 새로운과학적 발견이 필요해도 마찬가지임",
-      "url": "https://news.hada.io/topic?id=40112",
-      "published": "2027-01-01T10:20:02+09:00",
-      "metric": {
-        "points": null,
-        "comments": null
-      },
-      "heat": 95,
-      "metric_label": "GeekNews 인기글",
-      "rank": 25
     },
     {
       "source": "hackernews",
@@ -477,24 +403,98 @@
       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "published": "2026-12-30T04:39:27Z",
       "metric": {
-        "points": 1428,
-        "comments": 606,
+        "points": 1431,
+        "comments": 609,
         "discussion": "https://news.ycombinator.com/item?id=51114459"
       },
-      "heat": 71.4,
-      "metric_label": "HN 1428점 · 댓글 606",
-      "rank": 26
+      "heat": 71.55,
+      "metric_label": "HN 1431점 · 댓글 609",
+      "rank": 22
     },
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
       "category": "트렌드",
-      "title": "blood-dav",
-      "title_ko": "blood-dav",
-      "summary_ko": "하나의 바이너리로 구성된 WebDAV. 피로 쓰여졌습니다.",
-      "summary_original": "WebDAV in one binary. Written in Blood.",
-      "url": "https://www.producthunt.com/products/blood-dav",
-      "published": "2026-12-30T05:38:47-08:00",
+      "title": "Spotyum",
+      "title_ko": "Spotyum",
+      "summary_ko": "영상에서 음식을 보시겠어요? 이름을 알아낸 후 주문하거나 요리해 보세요.",
+      "summary_original": "See food in a video? Get its name, then order or cook it",
+      "url": "https://www.producthunt.com/products/spotyum",
+      "published": "2026-12-31T11:05:48-08:00",
+      "metric": {
+        "points": null,
+        "comments": null
+      },
+      "heat": 86,
+      "metric_label": "Product Hunt 신규 출시",
+      "rank": 23
+    },
+    {
+      "source": "github",
+      "source_label": "GitHub Trending",
+      "category": "AI",
+      "title": "AlexsJones/llmfit",
+      "title_ko": "AlexsJones/llmfit",
+      "summary_ko": "수백 개의 모델 및 제공업체. 하드웨어에서 실행되는 항목을 찾는 명령은 하나입니다.",
+      "summary_original": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "published": "2027-01-02",
+      "metric": {
+        "points": 45,
+        "stars": 42509,
+        "language": "Rust"
+      },
+      "heat": 83,
+      "metric_label": "오늘 +45★ · 누적 42,509★ · Rust",
+      "rank": 24
+    },
+    {
+      "source": "geeknews",
+      "source_label": "GeekNews",
+      "category": "트렌드",
+      "title": "AI에이전트는 환각을 일으키지 않는다",
+      "title_ko": "AI에이전트는 환각을 일으키지 않는다",
+      "summary_ko": "LLM이 한 번에 내놓은 답에서는 오류로 남을 환각도에이전트가 도구로 검증하며 재시도할 때는 답을 찾기 위한 가설 이 될 수 있음",
+      "summary_original": "LLM이 한 번에 내놓은 답에서는 오류로 남을 환각도에이전트가 도구로 검증하며 재시도할 때는 답을 찾기 위한 가설 이 될 수 있음",
+      "url": "https://news.hada.io/topic?id=40165",
+      "published": "2027-01-02T09:02:06+09:00",
+      "metric": {
+        "points": null,
+        "comments": null
+      },
+      "heat": 95,
+      "metric_label": "GeekNews 인기글",
+      "rank": 25
+    },
+    {
+      "source": "hackernews",
+      "source_label": "Hacker News",
+      "category": "AI",
+      "title": "Claude Sift Beacon Evidence",
+      "title_ko": "클로드 시프트 비콘 증거",
+      "summary_ko": "",
+      "summary_original": "",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "published": "2026-12-31T08:50:46Z",
+      "metric": {
+        "points": 1363,
+        "comments": 2,
+        "discussion": "https://news.ycombinator.com/item?id=51130170"
+      },
+      "heat": 68.15,
+      "metric_label": "HN 1363점 · 댓글 2",
+      "rank": 26
+    },
+    {
+      "source": "producthunt",
+      "source_label": "Product Hunt",
+      "category": "개발도구",
+      "title": "Autumn",
+      "title_ko": "Autumn",
+      "summary_ko": "오픈 소스 Skydive 대안: 음성으로 Windows 제어",
+      "summary_original": "Open-source Skydive alternative: control Windows by voice",
+      "url": "https://www.producthunt.com/products/autumn-5",
+      "published": "2026-12-31T05:03:30-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -506,32 +506,32 @@
     {
       "source": "github",
       "source_label": "GitHub Trending",
-      "category": "AI",
-      "title": "firecrawl/firecrawl",
-      "title_ko": "firecrawl/firecrawl",
-      "summary_ko": "Firecrawl은 에이전트를 더욱 스마트하게 만드는 지식 인프라입니다. 이는 귀하의 에이전트를 웹과 다른 모든 라이브러리인 알렉산드리아에 연결합니다.",
-      "summary_original": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "published": "2027-01-01",
+      "category": "트렌드",
+      "title": "OpenBMB/MiniCPM-o",
+      "title_ko": "OpenBMB/MiniCPM-o",
+      "summary_ko": "생각하고 행동하면서 보고, 듣고, 말해보세요.",
+      "summary_original": "See, listen, and speak while thinking and acting.",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "published": "2027-01-02",
       "metric": {
-        "points": 1189,
-        "stars": 227448,
-        "language": "TypeScript"
+        "points": 362,
+        "stars": 28404,
+        "language": "Python"
       },
       "heat": 80,
-      "metric_label": "오늘 +1,189★ · 누적 227,448★ · TypeScript",
+      "metric_label": "오늘 +362★ · 누적 28,404★ · Python",
       "rank": 28
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "AI",
-      "title": "다리오 아모데이 - 우리가 이해하지 못하는 AI가 다음 AI를 만들고 있다",
-      "title_ko": "다리오 아모데이 - 우리가 이해하지 못하는 AI가 다음 AI를 만들고 있다",
-      "summary_ko": "Anthropic CEO 다리오 아모데이(CBS 60 Minutes 인터뷰), 우리가 다 이해하지 못한 AI가 다음 AI를 설계하고, 그과정이 열 세대나 이어질 수 있음",
-      "summary_original": "Anthropic CEO 다리오 아모데이(CBS 60 Minutes 인터뷰), 우리가 다 이해하지 못한 AI가 다음 AI를 설계하고, 그과정이 열 세대나 이어질 수 있음",
-      "url": "https://news.hada.io/topic?id=40111",
-      "published": "2027-01-01T10:10:02+09:00",
+      "category": "트렌드",
+      "title": "DialKit - 웹 앱에서 디자인과 애니메이션을 실시간으로 조절하고 코드에 저장하는 도구",
+      "title_ko": "DialKit - 웹 앱에서 디자인과 애니메이션을 실시간으로 조절하고 코드에 저장하는 도구",
+      "summary_ko": "실행 중인 웹 앱 위에 디자인 편집 패널을 띄워 여백, 색상, 그라데이션, 모서리 모양, 애니메이션 등을 실시간으로 조절하는 오픈소스 라이브러리",
+      "summary_original": "실행 중인 웹 앱 위에 디자인 편집 패널을 띄워 여백, 색상, 그라데이션, 모서리 모양, 애니메이션 등을 실시간으로 조절하는 오픈소스 라이브러리",
+      "url": "https://news.hada.io/topic?id=40164",
+      "published": "2027-01-02T09:00:02+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -543,13 +543,13 @@
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "트렌드",
-      "title": "Stem Fission by Meta",
-      "title_ko": "Stem Fission by Meta",
-      "summary_ko": "노래를 보컬, 드럼, 베이스 등으로 분리하세요",
-      "summary_original": "Split any song into vocals, drums, bass and the rest",
-      "url": "https://www.producthunt.com/products/meta",
-      "published": "2026-12-30T04:14:35-08:00",
+      "category": "AI",
+      "title": "Hum",
+      "title_ko": "Hum",
+      "summary_ko": "상담원이 서로 대화할 수 있도록 하세요.",
+      "summary_original": "Let your agents talk to each other",
+      "url": "https://www.producthunt.com/products/hum-9",
+      "published": "2026-12-31T14:43:33-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -562,31 +562,31 @@
       "source": "github",
       "source_label": "GitHub Trending",
       "category": "AI",
-      "title": "shinyobjectz/raea",
-      "title_ko": "shinyobjectz/raea",
-      "summary_ko": "Render Anything 엔진: AI에게 무엇을 만들 것인지 알려줍니다. TypeScript의 비디오, 모션 그래픽, 3D 및 게임, Solid 및 Three.js를 사용하여 자체 GPU에서 렌더링합니다. 맥OS, 리눅스, 윈도우.",
-      "summary_original": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "url": "https://github.com/shinyobjectz/raea",
-      "published": "2027-01-01",
+      "title": "KeygraphHQ/shannon",
+      "title_ko": "KeygraphHQ/shannon",
+      "summary_ko": "Shannon은 웹 애플리케이션 및 API를 위한 AI 침투 테스터입니다. 소스 코드를 분석하고, 공격 벡터를 식별하고, 실제 익스플로잇을 실행하여 취약점이 프로덕션에 도달하기 전에 이를 입증합니다.",
+      "summary_original": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "published": "2027-01-02",
       "metric": {
-        "points": 318,
-        "stars": 9664,
+        "points": 444,
+        "stars": 56510,
         "language": "TypeScript"
       },
       "heat": 77,
-      "metric_label": "오늘 +318★ · 누적 9,664★ · TypeScript",
+      "metric_label": "오늘 +444★ · 누적 56,510★ · TypeScript",
       "rank": 31
     },
     {
       "source": "geeknews",
       "source_label": "GeekNews",
-      "category": "AI",
-      "title": "사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?",
-      "title_ko": "사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?",
-      "summary_ko": "Microsoft CEO 사티아 나델라, 훗날 역사가들이 지금을 AI의 황금기라고 부른다면, 정작 이 시대를 살아가는 사람들도 그렇게 느낄까?",
-      "summary_original": "Microsoft CEO 사티아 나델라, 훗날 역사가들이 지금을 AI의 황금기라고 부른다면, 정작 이 시대를 살아가는 사람들도 그렇게 느낄까?",
-      "url": "https://news.hada.io/topic?id=40110",
-      "published": "2027-01-01T10:00:03+09:00",
+      "category": "트렌드",
+      "title": "아무래도 AI가 내 학위논문 문제를 이미 푼 것 같다",
+      "title_ko": "아무래도 AI가 내 학위논문 문제를 이미 푼 것 같다",
+      "summary_ko": "정수론을 연구하는 한 대학원생은 학위논문에서 증명하려던 명제가 AI가 내놓은 결과의 간단한 따름정리 일 가능성이 크다고 봄",
+      "summary_original": "정수론을 연구하는 한 대학원생은 학위논문에서 증명하려던 명제가 AI가 내놓은 결과의 간단한 따름정리 일 가능성이 크다고 봄",
+      "url": "https://news.hada.io/topic?id=40163",
+      "published": "2027-01-02T08:33:03+09:00",
       "metric": {
         "points": null,
         "comments": null
@@ -598,13 +598,13 @@
     {
       "source": "producthunt",
       "source_label": "Product Hunt",
-      "category": "개발도구",
-      "title": "Bloodmotion",
-      "title_ko": "Bloodmotion",
-      "summary_ko": "브라우저 없이 HTML을 비디오로 변환하는 오픈 소스 소프트웨어",
-      "summary_original": "Open-source software to turn HTML to video without a browser",
-      "url": "https://www.producthunt.com/products/bloodmotion",
-      "published": "2026-12-29T13:35:14-08:00",
+      "category": "AI",
+      "title": "Graphify",
+      "title_ko": "Graphify",
+      "summary_ko": "팀과 AI 코딩 에이전트를 위한 공유 컨텍스트",
+      "summary_original": "Shared context for your team and AI coding agents",
+      "url": "https://www.producthunt.com/products/graphify-4",
+      "published": "2026-12-31T08:40:49-08:00",
       "metric": {
         "points": null,
         "comments": null
@@ -616,29 +616,29 @@
     {
       "source": "github",
       "source_label": "GitHub Trending",
-      "category": "AI",
-      "title": "hatchet-dev/hatchet",
-      "title_ko": "hatchet-dev/hatchet",
-      "summary_ko": "🪓 백그라운드 작업, AI 에이전트 및 내구성 있는 워크플로를 위한 오케스트레이션 엔진",
-      "summary_original": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "published": "2027-01-01",
+      "category": "트렌드",
+      "title": "soxoj/maigret",
+      "title_ko": "soxoj/maigret",
+      "summary_ko": "🕵️‍♂️ 30,000개 웹사이트에서 사용자 이름으로 개인에 대한 서류 수집",
+      "summary_original": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "url": "https://github.com/soxoj/maigret",
+      "published": "2027-01-02",
       "metric": {
-        "points": 35,
-        "stars": 8797,
-        "language": "Go"
+        "points": 684,
+        "stars": 43830,
+        "language": "Python"
       },
       "heat": 74,
-      "metric_label": "오늘 +35★ · 누적 8,797★ · Go",
+      "metric_label": "오늘 +684★ · 누적 43,830★ · Python",
       "rank": 34
     }
   ],
   "categories": {
-    "AI": 17,
+    "AI": 14,
+    "개발도구": 2,
+    "트렌드": 13,
     "앱·디자인": 3,
-    "트렌드": 12,
-    "생산성": 1,
-    "개발도구": 1
+    "생산성": 2
   },
   "sources": [
     {
@@ -673,15 +673,13 @@
     }
   ],
   "translation": {
-    "google": 24,
+    "google": 26,
     "mymemory": 0,
     "skipped_ko": 0,
-    "failed": 1
+    "failed": 0
   },
   "stats": {
-    "errors": [
-      "translate/mymemory: GET 실패 https://api.mymemory.translated.net/get?q=Skills%20for%20Real%20Engineers.%20Straight%20from%20my%20.agents%20dir"
-    ],
+    "errors": [],
     "requests": 38
   }
 }
